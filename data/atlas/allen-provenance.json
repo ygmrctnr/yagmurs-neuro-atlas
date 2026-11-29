@@ -1,0 +1,444 @@
+{
+  "source": "Allen Human Reference Atlas – 3D, 2020",
+  "version": "1.0.0",
+  "rrid": "SCR_017764",
+  "authors": "Song-Lin Ding et al.",
+  "copyright": "© 2019 Allen Institute for Brain Science",
+  "license": "CC BY 4.0",
+  "url": "https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405",
+  "download": "https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/annotation_full.nii.gz",
+  "sha256": "2b05581e39c44f2623d9b0a69f64e3df0823c20d054abef92973812313335dc3",
+  "space": "MNI152 ICBM 2009b symmetric, 0.5 mm",
+  "method": "0.5 isosurface of original label mask; paired structures separated at native x=0. No smoothing or manual boundary edits.",
+  "symmetry": "Source full atlas is symmetric, derived from a mirrored hemisphere; not independently segmented left/right subjects.",
+  "displayAffine": [
+    [
+      1.03229574,
+      -0.02705733,
+      -0.02159152,
+      1.09455822
+    ],
+    [
+      0.02313874,
+      1.01851402,
+      -0.17007812,
+      -1.60988073
+    ],
+    [
+      0.02574668,
+      0.16949888,
+      1.018548,
+      0.07999417
+    ]
+  ],
+  "registration": "Inherited approximate MNI display affine. Not validated subject registration.",
+  "structures": [
+    [
+      "Olfactory bulb and tract",
+      "olfactory_bulb_tract",
+      [
+        10307,
+        12073
+      ],
+      true,
+      "#b5db8c"
+    ],
+    [
+      "Midbrain tegmentum",
+      "midbrain_tegmentum",
+      [
+        12195
+      ],
+      false,
+      "#f49c74"
+    ],
+    [
+      "Cerebral peduncle",
+      "cerebral_peduncle",
+      [
+        12330
+      ],
+      true,
+      "#d9b86e"
+    ],
+    [
+      "Basilar pons",
+      "basilar_pons",
+      [
+        12405
+      ],
+      false,
+      "#efb687"
+    ],
+    [
+      "Pontine tegmentum",
+      "pontine_tegmentum",
+      [
+        12416
+      ],
+      false,
+      "#e690aa"
+    ],
+    [
+      "Middle cerebellar peduncle",
+      "middle_cerebellar_peduncle",
+      [
+        12768
+      ],
+      true,
+      "#83d5c3"
+    ],
+    [
+      "Inferior cerebellar peduncle",
+      "inferior_cerebellar_peduncle",
+      [
+        12741
+      ],
+      true,
+      "#80bce8"
+    ],
+    [
+      "Medullary pyramid",
+      "medullary_pyramid",
+      [
+        12535
+      ],
+      true,
+      "#e8cb8a"
+    ],
+    [
+      "Inferior olive",
+      "inferior_olive",
+      [
+        12600
+      ],
+      true,
+      "#ae99e8"
+    ],
+    [
+      "Cerebral aqueduct",
+      "cerebral_aqueduct",
+      [
+        12369
+      ],
+      false,
+      "#6bdce8"
+    ]
+  ],
+  "callosum": {
+    "label": 10561,
+    "voxels": 174287,
+    "components": 1,
+    "vertices": 50278,
+    "faces": 100560,
+    "sourceBounds": [
+      [
+        -16.25,
+        -45.75,
+        -8.25
+      ],
+      [
+        16.25,
+        35.25,
+        32.25
+      ]
+    ],
+    "displayBounds": [
+      [
+        -16.2105934,
+        -51.584729765,
+        -4.5586499300000005
+      ],
+      [
+        18.630517299999998,
+        34.535695245,
+        32.30332877
+      ]
+    ],
+    "displayAffine": [
+      [
+        1.03229574,
+        -0.02705733,
+        -0.02159152,
+        1.09455822
+      ],
+      [
+        0.02313874,
+        1.01851402,
+        -0.17007812,
+        -1.60988073
+      ],
+      [
+        0.02574668,
+        0.16949888,
+        1.018548,
+        0.07999417
+      ]
+    ],
+    "sourceSha256": "2b05581e39c44f2623d9b0a69f64e3df0823c20d054abef92973812313335dc3",
+    "method": "Single 0.5 isosurface of Allen label 10561; no union of separately closed surfaces, no smoothing of coordinates",
+    "license": "CC BY 4.0",
+    "attribution": "© 2019 Allen Institute for Brain Science; Ding et al. (2020), RRID:SCR_017764"
+  },
+  "displayRefinement": {
+    "method": "3 Taubin pairs (0.5, -0.53), displacement capped at 0.2 mm",
+    "sourceMasksUnchanged": true,
+    "audit": [
+      {
+        "key": "allen_olfactory_bulb_tract_l",
+        "vertices": 1874,
+        "maxDisplacementMm": 0.16512894300881695,
+        "volumeRatio": 1.001809682998821
+      },
+      {
+        "key": "allen_olfactory_bulb_tract_r",
+        "vertices": 1874,
+        "maxDisplacementMm": 0.15712944256845207,
+        "volumeRatio": 1.0013155127751356
+      },
+      {
+        "key": "allen_midbrain_tegmentum",
+        "vertices": 19644,
+        "maxDisplacementMm": 0.1764817184665641,
+        "volumeRatio": 0.9993977455146572
+      },
+      {
+        "key": "allen_cerebral_peduncle_l",
+        "vertices": 5441,
+        "maxDisplacementMm": 0.16811536278247466,
+        "volumeRatio": 1.0003389820020023
+      },
+      {
+        "key": "allen_cerebral_peduncle_r",
+        "vertices": 5441,
+        "maxDisplacementMm": 0.16881836878882714,
+        "volumeRatio": 1.0003375739147413
+      },
+      {
+        "key": "allen_basilar_pons",
+        "vertices": 18394,
+        "maxDisplacementMm": 0.1652583578963983,
+        "volumeRatio": 1.0000895187487602
+      },
+      {
+        "key": "allen_pontine_tegmentum",
+        "vertices": 13230,
+        "maxDisplacementMm": 0.17245837857690224,
+        "volumeRatio": 1.000008884299743
+      },
+      {
+        "key": "allen_middle_cerebellar_peduncle_l",
+        "vertices": 3993,
+        "maxDisplacementMm": 0.16447338297916997,
+        "volumeRatio": 1.0002174501140153
+      },
+      {
+        "key": "allen_middle_cerebellar_peduncle_r",
+        "vertices": 3993,
+        "maxDisplacementMm": 0.16443742362793035,
+        "volumeRatio": 1.000162745738801
+      },
+      {
+        "key": "allen_inferior_cerebellar_peduncle_l",
+        "vertices": 1330,
+        "maxDisplacementMm": 0.1540940798636316,
+        "volumeRatio": 1.0016357060086825
+      },
+      {
+        "key": "allen_inferior_cerebellar_peduncle_r",
+        "vertices": 1330,
+        "maxDisplacementMm": 0.1634007816872698,
+        "volumeRatio": 1.0018813880390707
+      },
+      {
+        "key": "allen_medullary_pyramid_l",
+        "vertices": 1921,
+        "maxDisplacementMm": 0.16876961634505988,
+        "volumeRatio": 0.9986965873850341
+      },
+      {
+        "key": "allen_medullary_pyramid_r",
+        "vertices": 1921,
+        "maxDisplacementMm": 0.16409285112774868,
+        "volumeRatio": 0.9993885161957842
+      },
+      {
+        "key": "allen_inferior_olive_l",
+        "vertices": 1282,
+        "maxDisplacementMm": 0.1540236348822834,
+        "volumeRatio": 1.0013869659682397
+      },
+      {
+        "key": "allen_inferior_olive_r",
+        "vertices": 1282,
+        "maxDisplacementMm": 0.16351261283587779,
+        "volumeRatio": 1.0014265601046117
+      },
+      {
+        "key": "allen_cerebral_aqueduct",
+        "vertices": 1410,
+        "maxDisplacementMm": 0.16342301313292387,
+        "volumeRatio": 1.0023694808195602
+      },
+      {
+        "key": "corpus_callosum",
+        "vertices": 50278,
+        "maxDisplacementMm": 0.1726335260692948,
+        "volumeRatio": 1.0001335887844858
+      }
+    ]
+  },
+  "brainstemRegistration": {
+    "matrix": [
+      [
+        0.7684340282778891,
+        0.0,
+        0.0,
+        0.9127623370743679
+      ],
+      [
+        0.0,
+        0.7556226212948705,
+        0.1397329953978388,
+        -4.789600729248022
+      ],
+      [
+        0.0,
+        -0.1397329953978391,
+        0.7556226212948706,
+        -9.073480387170427
+      ]
+    ],
+    "source": [
+      [
+        0.0,
+        -29.75,
+        -16.25
+      ],
+      [
+        0.0,
+        -28.25,
+        -32.25
+      ],
+      [
+        0.0,
+        -40.25,
+        -55.5
+      ]
+    ],
+    "target": [
+      [
+        0.5718537422260326,
+        -27.825726642361857,
+        -15.710350847094144
+      ],
+      [
+        0.9849999999999994,
+        -33.735270927157046,
+        -31.179534419901348
+      ],
+      [
+        1.181433268997072,
+        -41.57995868182143,
+        -45.18654171134463
+      ]
+    ],
+    "errors": [
+      2.293495103111663,
+      3.522734863607167,
+      1.4187007175421653
+    ],
+    "method": "Similarity fit to three matched compartment bounding-box centers after native brainstem group fit; not tissue-boundary validation",
+    "active": false,
+    "retiredReason": "Reference source-preserving mode removes unsupported 3-point similarity fit; MRI2009c registration still unverified."
+  },
+  "sourcePlacementV07": {
+    "status": "Restored Allen 2009b source geometry for 16 previously custom-positioned models",
+    "restoredMeshes": [
+      "allen_olfactory_bulb_tract_l",
+      "allen_olfactory_bulb_tract_r",
+      "allen_midbrain_tegmentum",
+      "allen_cerebral_peduncle_l",
+      "allen_cerebral_peduncle_r",
+      "allen_basilar_pons",
+      "allen_pontine_tegmentum",
+      "allen_middle_cerebellar_peduncle_l",
+      "allen_middle_cerebellar_peduncle_r",
+      "allen_inferior_cerebellar_peduncle_l",
+      "allen_inferior_cerebellar_peduncle_r",
+      "allen_medullary_pyramid_l",
+      "allen_medullary_pyramid_r",
+      "allen_inferior_olive_l",
+      "allen_inferior_olive_r",
+      "allen_cerebral_aqueduct"
+    ],
+    "coordinateRegistration": "Native source 2009b reference → existing 3D displayAffine only",
+    "MRI2009cRegistration": "NOT PERFORMED; both source and MRI are symmetric templates, but different nonlinear versions.",
+    "olfactoryMethod": "Exact mesh index match to original Allen label isosurface + inverse rigid correction, smoothing preserved",
+    "brainstemMethod": "Retired 14-structure heuristic fit and restored v1.152.98 source positions",
+    "previousBrainstemRegistration": {
+      "matrix": [
+        [
+          0.7684340282778891,
+          0.0,
+          0.0,
+          0.9127623370743679
+        ],
+        [
+          0.0,
+          0.7556226212948705,
+          0.1397329953978388,
+          -4.789600729248022
+        ],
+        [
+          0.0,
+          -0.1397329953978391,
+          0.7556226212948706,
+          -9.073480387170427
+        ]
+      ],
+      "source": [
+        [
+          0.0,
+          -29.75,
+          -16.25
+        ],
+        [
+          0.0,
+          -28.25,
+          -32.25
+        ],
+        [
+          0.0,
+          -40.25,
+          -55.5
+        ]
+      ],
+      "target": [
+        [
+          0.5718537422260326,
+          -27.825726642361857,
+          -15.710350847094144
+        ],
+        [
+          0.9849999999999994,
+          -33.735270927157046,
+          -31.179534419901348
+        ],
+        [
+          1.181433268997072,
+          -41.57995868182143,
+          -45.18654171134463
+        ]
+      ],
+      "errors": [
+        2.293495103111663,
+        3.522734863607167,
+        1.4187007175421653
+      ],
+      "method": "Similarity fit to three matched compartment bounding-box centers after native brainstem group fit; not tissue-boundary validation"
+    },
+    "validationStatus": "Geometric source fidelity check. NOT independent anatomical/MRI overlap validation."
+  },
+  "placementCorrection": "Retired 2026-11-22: olfactory bulb/tract returned to Allen 2009b source placement. No MRI2009c registration."
+}

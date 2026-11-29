@@ -1,0 +1,313 @@
+/* NeuroAtlas v12: dedicated disease mode; scoped to the existing atlas shell. */
+#brain-atlas-app-shell .yna-clinic-nav{border:1px solid rgba(177,142,241,.45)!important;background:rgba(116,78,177,.14)!important;color:#d6c8ff!important;}
+#brain-atlas-app-shell.yna-clinic-open .yna-clinic-nav{background:linear-gradient(120deg,#b8a7ff,#7c9dff)!important;color:#141126!important;border-color:transparent!important;font-weight:750!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{display:grid!important;grid-template-columns:minmax(0,1fr) clamp(315px,29vw,430px)!important;grid-template-areas:none!important;gap:0!important;padding:0!important;overflow:hidden!important;height:calc(100dvh - 65px)!important;min-height:520px!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-left,#brain-atlas-app-shell.yna-clinic-open .ba-v163-right{display:none!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-viewer{display:flex!important;grid-column:1!important;grid-row:1!important;grid-area:auto!important;order:1!important;width:100%!important;max-width:none!important;height:100%!important;min-height:0!important;border:0!important;border-radius:0!important;position:relative!important;background:radial-gradient(circle at 48% 42%,rgba(127,65,149,.23),rgba(12,9,26,.96) 75%)!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-stage{height:100%!important;min-height:0!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-help{opacity:.8!important;}
+#brain-atlas-app-shell.yna-clinic-open #ba-label-layer{pointer-events:none!important;}
+#brain-atlas-app-shell #yna-clinic-panel{display:none!important;}
+#brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{display:flex!important;flex-direction:column!important;grid-column:2!important;grid-row:1!important;grid-area:auto!important;order:2!important;align-self:stretch!important;position:relative!important;z-index:12!important;min-width:0!important;min-height:0!important;height:100%!important;max-height:100%!important;overflow:hidden!important;border:0!important;border-left:1px solid rgba(190,163,235,.16)!important;border-radius:0!important;background:linear-gradient(155deg,#1b132d,#141223 65%,#111627)!important;box-shadow:-18px 0 60px rgba(0,0,0,.16)!important;color:#f5f0ff!important;visibility:visible!important;opacity:1!important;padding:0!important;}
+#yna-clinic-panel,#yna-clinic-panel *{box-sizing:border-box;}
+#yna-clinic-panel button{cursor:pointer;color:inherit;font:inherit;}
+#yna-clinic-panel button:focus-visible,#yna-clinic-panel a:focus-visible{outline:2px solid #c3b1ff;outline-offset:2px;}
+#yna-clinic-panel .ync-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:22px 22px 18px;scrollbar-width:thin;scrollbar-color:rgba(181,156,230,.5) transparent;}
+#brain-atlas-app-shell.yna-clinic-loading .ba-v163-layout,#brain-atlas-app-shell.yna-clinic-loading .ba-v163-header{visibility:hidden!important;}
+#brain-atlas-app-shell.yna-clinic-loading::after{content:"Preparing Alzheimer’s 3D progression…";position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 42%,#312047 0,#130d20 72%);color:#f4ecff;font:650 18px/1.4 system-ui,sans-serif;letter-spacing:.01em;}
+#yna-clinic-panel .ync-eyebrow{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#b1a0ea;font-weight:750;}
+#yna-clinic-panel .ync-label{font-size:11px;color:#b8a7d2;font-weight:750;letter-spacing:.015em;}
+#yna-clinic-panel .ync-header{padding-bottom:14px;border-bottom:1px solid rgba(184,155,237,.16)}
+#yna-clinic-panel h2{font-size:clamp(26px,2.2vw,37px);line-height:1.07;font-weight:760;letter-spacing:-.036em;margin:9px 0 11px;color:#f7f0ff!important;}
+#yna-clinic-panel .ync-copy{font-size:12.5px;line-height:1.68;color:#d4cadf!important;margin:8px 0 0;}
+#yna-clinic-panel .ync-lead{font-size:12.5px;line-height:1.7;color:#e5dcf0!important;margin:0;}
+#yna-clinic-panel .ync-segment-title{display:flex;justify-content:space-between;align-items:center;margin:18px 0 8px;gap:12px;}
+#yna-clinic-panel .ync-pillrow{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px;}
+#yna-clinic-panel .ync-pill{background:rgba(145,113,203,.1);border:1px solid rgba(194,170,235,.21);padding:7px 12px;border-radius:999px;font:650 11px/1.2 system-ui;}
+#yna-clinic-panel .ync-pill[aria-selected=true]{background:#b6a2fd;border-color:#b6a2fd;color:#181129;font-weight:750;}
+#yna-clinic-panel .ync-pill:disabled{opacity:.45;cursor:not-allowed;}
+#yna-clinic-panel .ync-stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;}
+#yna-clinic-panel .ync-stage-btn{min-height:51px;padding:6px 4px;border-radius:12px;border:1px solid rgba(192,161,237,.25);background:rgba(148,123,185,.085);font-size:11px;line-height:1.2;text-align:center;font-weight:690;}
+#yna-clinic-panel .ync-stage-btn[aria-pressed=true]{color:#18132c;background:#ada2f7;box-shadow:0 0 24px rgba(180,160,255,.12);border-color:#c7bbff;}
+#yna-clinic-panel .ync-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 12px;}
+#yna-clinic-panel .ync-action{padding:9px 12px;border-radius:11px;border:1px solid rgba(171,150,239,.36);background:rgba(142,119,199,.18);font-weight:700;font-size:12px;}
+#yna-clinic-panel .ync-action.primary{background:#a9aaff;border-color:#a9aaff;color:#171429;}
+#yna-clinic-panel .ync-switch{display:flex;align-items:center;gap:9px;font:650 12px/1.3 system-ui;color:#dbd2ed;cursor:pointer;margin:0 0 13px;}
+#yna-clinic-panel .ync-switch input{width:16px;height:16px;accent-color:#b5a1fe;}
+#yna-clinic-panel .ync-legend{display:flex;align-items:center;gap:13px;flex-wrap:wrap;border:1px solid rgba(163,141,214,.22);padding:9px 10px;border-radius:10px;background:rgba(140,110,170,.07);font:11px/1.4 system-ui;color:#c9c0dc;}
+#yna-clinic-panel .ync-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#c967d2;box-shadow:0 0 10px rgba(208,100,228,.6);margin-right:4px;vertical-align:middle;}
+#yna-clinic-panel .ync-section{margin:16px 0 0;padding-top:15px;border-top:1px solid rgba(184,155,237,.17);}
+#yna-clinic-panel .ync-section h3{margin:0 0 7px;font-size:12px;color:#b7a5d2;letter-spacing:.025em;font-weight:780;}
+#yna-clinic-panel .ync-stagehead{margin:14px 0 0;padding:13px;border-radius:14px;background:linear-gradient(130deg,rgba(175,118,226,.15),rgba(93,102,160,.08));border:1px solid rgba(195,151,235,.19);}
+#yna-clinic-panel .ync-stagehead strong{display:block;color:#faf2ff;font-size:15px;margin:6px 0;font-weight:760;}
+#yna-clinic-panel .ync-regions{display:flex;flex-wrap:wrap;gap:7px;}
+#yna-clinic-panel .ync-region{border:1px solid rgba(179,146,227,.23);background:rgba(183,159,238,.09);border-radius:100px;font-size:11px;padding:6px 9px;line-height:1.2;text-align:left;}
+#yna-clinic-panel .ync-region:hover{background:rgba(195,150,240,.25);}
+#yna-clinic-panel .ync-region:disabled{opacity:.7;cursor:default;}
+#yna-clinic-panel .ync-region-message{font-size:11px;color:#cbb4ed;line-height:1.55;min-height:0;margin-top:7px;}
+#yna-clinic-panel details{border-top:1px solid rgba(180,148,230,.2);padding:13px 0;}
+#yna-clinic-panel details summary{cursor:pointer;font-weight:780;font-size:13px;color:#c3b3e1;}
+#yna-clinic-panel .ync-paper{padding:12px 0;border-bottom:1px solid rgba(193,160,232,.11);}
+#yna-clinic-panel .ync-paper a{font-size:12px;color:#aaaaff;text-decoration:none;font-weight:700;line-height:1.45;display:block;}
+#yna-clinic-panel .ync-paper a:hover{text-decoration:underline;}
+#yna-clinic-panel .ync-paper small{display:block;color:#9b8cb6;font-size:10px;line-height:1.55;margin-top:5px;}
+#yna-clinic-panel .ync-paper p{font-size:11px;color:#cac0dc!important;line-height:1.6;margin-top:6px;}
+#yna-clinic-panel .ync-disclaimer{margin-top:16px;padding:12px;border:1px solid rgba(179,153,221,.22);background:rgba(154,131,191,.08);border-radius:12px;font-size:11px;line-height:1.6;color:#c3b8d6;}
+#brain-atlas-app-shell .ync-overlay-chip{display:none;position:absolute;top:58px;left:22px;z-index:7;max-width:min(380px,75%);border:1px solid rgba(180,148,244,.27);background:rgba(18,13,34,.78);backdrop-filter:blur(12px);border-radius:12px;padding:11px 13px;color:#e1d0f6;pointer-events:none;font-size:11px;line-height:1.5;}
+#brain-atlas-app-shell.yna-clinic-open .ync-overlay-chip{display:block;}
+#brain-atlas-app-shell .ync-overlay-chip strong{display:block;font-size:13px;color:#faf0ff;margin-bottom:3px;}
+#brain-atlas-app-shell.yna-clinic-open #ba-label-layer{opacity:.1;}
+@media(max-width:900px){
+  #brain-atlas-app-shell.yna-clinic-open{overflow-y:auto!important;height:auto!important;}
+  #brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{display:flex!important;flex-direction:column!important;height:auto!important;min-height:100dvh!important;overflow:visible!important;}
+  #brain-atlas-app-shell.yna-clinic-open .ba-v163-viewer{height:53dvh!important;min-height:390px!important;flex:0 0 auto!important;order:1!important;}
+  #brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{order:2!important;width:100%!important;min-height:650px!important;max-height:none!important;height:auto!important;overflow:visible!important;border-left:0!important;border-top:1px solid rgba(185,155,225,.2)!important;}
+  #yna-clinic-panel .ync-scroll{overflow:visible!important;padding:20px!important;}
+  #brain-atlas-app-shell .yna-clinic-nav{display:inline-flex!important;}
+}
+@media(prefers-reduced-motion:reduce){#brain-atlas-app-shell.yna-clinic-open *{scroll-behavior:auto!important;transition-duration:0ms!important;animation-duration:0ms!important;}}
+/* v12.1 — explicit progression scrubber and anatomical-context controls */
+#yna-clinic-panel .ync-scrub{margin:10px 0 8px;padding:12px 12px 8px;border:1px solid rgba(179,154,233,.23);border-radius:13px;background:rgba(138,110,186,.08)}
+#yna-clinic-panel .ync-scrub-head{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:9px;color:#b7a9d1;font-size:10px;font-weight:700}
+#yna-clinic-panel #ync-timeline-current{font-variant-numeric:tabular-nums;color:#edc2ff;font-weight:800;text-align:center}
+#yna-clinic-panel #ync-timeline{display:block;width:100%;margin:0;accent-color:#d58bea;background:linear-gradient(to right,#d58bea var(--ync-progress,0%),rgba(182,164,215,.19) var(--ync-progress,0%));height:7px;appearance:none;-webkit-appearance:none;border-radius:100px;cursor:pointer}
+#yna-clinic-panel #ync-timeline::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border-radius:50%;height:16px;width:16px;background:#e6b2fc;border:2px solid #271b43;box-shadow:0 0 0 3px rgba(219,151,246,.24)}
+#yna-clinic-panel #ync-timeline::-moz-range-thumb{border-radius:50%;height:14px;width:14px;background:#e6b2fc;border:2px solid #271b43}
+#yna-clinic-panel .ync-timeline-ticks{display:flex;justify-content:space-between;padding:7px 1px 0}
+#yna-clinic-panel .ync-timeline-ticks i{height:4px;width:4px;background:#b9b0ca;border-radius:100%}
+#yna-clinic-panel .ync-dot.context{background:#8baaba;box-shadow:none}
+#yna-clinic-panel .ync-context-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+#yna-clinic-panel .ync-context-tag{background:rgba(93,138,167,.14);border-color:rgba(153,183,212,.29);color:#d2dfec!important}
+#yna-clinic-panel .ync-full-context{margin:13px 0 3px;color:#c5bdd9}
+#yna-clinic-panel .ync-cerebellum-note{color:#b9adc9!important;font-style:italic}
+#yna-clinic-panel .ync-scrub-note{font-size:10px;line-height:1.4;color:#a99abc!important;margin:4px 0 0}
+
+/* v12.2 — real anatomy viewpoints and clearer stage visualization */
+#yna-clinic-panel .ync-view-controls{margin:3px 0 13px;padding:10px 11px 11px;border:1px solid rgba(176,143,228,.21);border-radius:13px;background:linear-gradient(130deg,rgba(76,59,108,.17),rgba(73,100,134,.075));}
+#yna-clinic-panel .ync-view-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:8px;}
+#yna-clinic-panel .ync-view-grid button{font:650 10.2px/1.3 system-ui!important;min-height:35px;padding:6px 4px;border-radius:8px;border:1px solid rgba(179,158,220,.24);background:rgba(131,111,172,.10);color:#ded4f1;}
+#yna-clinic-panel .ync-view-grid button:hover{background:rgba(179,157,229,.23);}
+#yna-clinic-panel .ync-view-grid button[aria-pressed=true]{background:rgba(178,157,248,.85);color:#1b1230;border-color:#beafff;font-weight:770;}
+#yna-clinic-panel .ync-view-grid #ync-focus-stage{border-color:rgba(143,197,214,.38);background:rgba(79,126,157,.18);}
+#yna-clinic-panel .ync-view-hint{display:block;color:#a9a0bb;font-size:10px;line-height:1.5;margin-top:7px;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-viewer{background:radial-gradient(ellipse at 49% 43%,rgba(119,66,145,.29),rgba(35,20,53,.93) 66%,rgba(15,11,29,.98) 100%)!important;}
+@media(max-width:480px){#yna-clinic-panel .ync-view-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+#yna-clinic-panel .ync-auto-switch{color:#dbceee;background:rgba(178,130,222,.08);border-radius:8px;padding:7px 8px;margin-bottom:8px;}
+/* v12.3 — visual hierarchy only: preserve all controls, move secondary view tools below the teaching content. */
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-viewer{background:radial-gradient(ellipse at 48% 42%,#392842 0%,#20162b 52%,#140e20 100%)!important;}
+#yna-clinic-panel .ync-scroll{padding:17px 20px 20px!important;display:flex;flex-direction:column;}
+#yna-clinic-panel .ync-scroll>*{flex-shrink:0;}
+#yna-clinic-panel .ync-header{order:0;padding-bottom:11px;}
+#yna-clinic-panel .ync-header>.ync-eyebrow:first-child{display:none;}
+#yna-clinic-panel .ync-header .ync-segment-title{margin:0 0 6px;}
+#yna-clinic-panel .ync-pillrow{gap:5px;margin:0 0 10px;}
+#yna-clinic-panel .ync-pill{padding:5px 9px;font-size:10px;}
+#yna-clinic-panel .ync-scroll>.ync-segment-title{order:1;margin-top:13px;}
+#yna-clinic-panel .ync-stages{order:2;}
+#yna-clinic-panel .ync-scrub{order:3;padding:8px 10px 5px;margin:7px 0 3px;}
+#yna-clinic-panel .ync-actions{order:4;margin:8px 0 9px;}
+#yna-clinic-panel .ync-auto-switch{order:5;}
+#yna-clinic-panel .ync-scroll>.ync-switch:not(.ync-auto-switch){order:6;margin-bottom:8px;}
+#yna-clinic-panel .ync-legend{order:7;gap:5px;padding:8px;}
+#yna-clinic-panel .ync-dot{background:#9056ef;box-shadow:none;}
+#yna-clinic-panel .ync-dot.context{background:#69a5aa;}
+#yna-clinic-panel .ync-stagehead{order:8;margin-top:10px;}
+#yna-clinic-panel .ync-scroll>.ync-section{order:9;}
+#yna-clinic-panel .ync-scroll>.ync-context-section{order:11;}
+#yna-clinic-panel .ync-view-controls{order:10;margin:13px 0 0;}
+#yna-clinic-panel .ync-scroll>details{order:12;}
+#yna-clinic-panel .ync-disclaimer{order:13;}
+#brain-atlas-app-shell.yna-clinic-open .ync-overlay-chip{backdrop-filter:none;box-shadow:none;background:rgba(20,14,32,.9);}
+/* v12.4: the actual stage, not just its parent, owns the Clinic backdrop. */
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-stage#ba-stage{background:radial-gradient(ellipse 68% 72% at 49% 43%,#48334e 0%,#2c2039 52%,#1b142b 100%)!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-stage#ba-stage::before{background:none!important;}
+#yna-clinic-panel .ync-dot{background:#a36ef3;}
+
+/* Phase 4 — Clinic only: restrained plum studio backdrop, no geometric change. */
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-stage#ba-stage{background:radial-gradient(ellipse 67% 75% at 49% 43%,#53334e 0%,#321c38 50%,#180f27 100%)!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-viewer{background:#180f27!important;}
+#yna-clinic-panel .ync-dot{background:#9452ec;}
+/* Phase 5: screen-space callouts anchored to existing anatomical faces. */
+.ync-anatomical-labels{position:absolute;pointer-events:none;z-index:6;overflow:hidden;display:none;}
+.yna-clinic-open .ync-anatomical-labels{display:block;}
+.ync-anatomical-labels svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;}
+.ync-anatomical-labels path{fill:none;stroke:#d3a9fa;stroke-width:1.15;opacity:.88;}
+.ync-anatomical-labels circle{fill:#e4b8ff;stroke:#291a40;stroke-width:1;}
+.ync-anatomical-labels .context{stroke:#9bb9c1;}
+.ync-anatomical-labels circle.context{fill:#9bb9c1;}
+.ync-anatomical-labels .selected{stroke:#77e9ee;}
+.ync-anatomical-labels circle.selected{fill:#77e9ee;}
+.ync-anatomical-tag{position:absolute;transform:translateY(-50%);font:600 11px/1.35 system-ui,sans-serif;color:#f0d8ff;background:rgba(23,16,39,.91);padding:4px 7px;border:1px solid #936cbe;border-radius:5px;white-space:normal;box-sizing:border-box;}
+.ync-anatomical-tag.context{color:#d3e6eb;border-color:#718b98;}
+.ync-anatomical-tag.selected{color:#a1f9f5;border-color:#56bfc4;}
+.ync-region[aria-pressed="true"]{outline:1px solid #74dce1;color:#c1fcff;background:#24434b;}
+.ync-anatomical-tag{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* Phase 6 — compact, document-order Clinic UI. Anatomy/scene CSS above stays intact. */
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{grid-template-columns:minmax(0,1fr) clamp(340px,28vw,420px)!important;}
+#brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{background:#191526!important;box-shadow:none!important;border-left-color:#3a3148!important;}
+#yna-clinic-panel .ync-scroll{padding:20px 19px 22px!important;display:block;scrollbar-gutter:stable;}
+#yna-clinic-panel .ync-scroll>*{order:0!important;}
+#yna-clinic-panel .ync-header{padding:0 0 13px;border:0;}
+#yna-clinic-panel .ync-header>.ync-eyebrow:first-child{display:block;color:#c6b3ed;font-size:10px;letter-spacing:.075em;line-height:1.4;}
+#yna-clinic-panel h2{font-size:29px;line-height:1.12;margin:5px 0 7px;letter-spacing:-.035em;}
+#yna-clinic-panel .ync-lead{font-size:12px;line-height:1.5;color:#d6cce6!important;}
+#yna-clinic-panel .ync-controls{border-top:1px solid #392e48;padding-top:10px;}
+#yna-clinic-panel .ync-segment-title{margin:0 0 7px;}
+#yna-clinic-panel .ync-label{font-size:10px;line-height:1.3;color:#b8a9d0;letter-spacing:.03em;}
+#yna-clinic-panel .ync-stages{gap:5px;}
+#yna-clinic-panel .ync-stage-btn{min-height:35px;padding:5px 4px;border-radius:7px;font-size:12px;background:#251f37;border-color:#443853;}
+#yna-clinic-panel .ync-stage-btn[aria-pressed=true]{background:#bdabf5;color:#231735;box-shadow:none;border-color:#bdabf5;}
+#yna-clinic-panel .ync-actions{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:6px;margin:8px 0 9px;}
+#yna-clinic-panel .ync-action{border-radius:7px;min-height:34px;font-size:11.5px;padding:6px 8px;border-color:#524565;background:#2a223c;}
+#yna-clinic-panel .ync-action.primary{background:#a9a4f4;color:#1b1530;border-color:#a9a4f4;}
+#yna-clinic-panel .ync-scrub{border:0;background:none;padding:4px 3px 1px;margin:0;}
+#yna-clinic-panel .ync-scrub-head{font-size:10px;margin:8px 0 0;line-height:1.25;}
+#yna-clinic-panel #ync-timeline{height:5px;}
+#yna-clinic-panel .ync-switches{display:grid;grid-template-columns:1.12fr 1fr;gap:6px;margin:10px 0 0;}
+#yna-clinic-panel .ync-switches .ync-switch{background:none;margin:0;padding:5px 0;gap:6px;font-size:11px;line-height:1.3;align-items:flex-start;}
+#yna-clinic-panel .ync-switches .ync-switch input{flex:0 0 16px;width:16px;height:16px;margin:1px 0 0;}
+#yna-clinic-panel .ync-switches small{display:block;font-size:10px;color:#b8a9ce;font-weight:400;margin-top:2px;}
+#yna-clinic-panel .ync-stagehead{background:#2a203c;border:0;border-left:3px solid #b99ae9;border-radius:5px;padding:10px 11px;margin:11px 0 0;}
+#yna-clinic-panel .ync-stagehead .ync-eyebrow{font-size:10px;letter-spacing:.065em;color:#cfb5f8;line-height:1.3;}
+#yna-clinic-panel .ync-stagehead strong{font-size:15px;line-height:1.3;margin:4px 0 3px;}
+#yna-clinic-panel .ync-copy{font-size:12px;line-height:1.5;margin:4px 0 0;color:#d9cfe6!important;}
+#yna-clinic-panel .ync-section{border-top:1px solid #392e48;padding-top:10px;margin:12px 0 0;}
+#yna-clinic-panel .ync-section h3{font-size:13px;color:#f0e6ff;letter-spacing:0;margin:0 0 6px;line-height:1.3;}
+#yna-clinic-panel .ync-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:5px;}
+#yna-clinic-panel .ync-regions{gap:5px;}
+#yna-clinic-panel .ync-region{font-size:11.5px;line-height:1.25;padding:5px 7px;min-height:28px;border-radius:6px;border-color:#57416f;background:#30243f;color:#ecdcff;max-width:100%;overflow-wrap:anywhere;}
+#yna-clinic-panel .ync-region[aria-pressed=true]{outline:1px solid #74dce1;background:#24434b;color:#c1fcff;}
+#yna-clinic-panel .ync-region-message{font-size:11px;margin:6px 0 0;line-height:1.45;}
+#yna-clinic-panel .ync-region-message:empty{display:none;}
+#yna-clinic-panel .ync-legend{border:0;padding:0;background:none;gap:4px 12px;margin:9px 0 0;font:10.5px/1.4 system-ui;color:#c1b5d3;}
+#yna-clinic-panel .ync-dot{width:8px;height:8px;background:#a471ef;}
+#yna-clinic-panel .ync-dot.deep{background:#e481b0;}
+#yna-clinic-panel .ync-dot.selected{background:#67d9d7;}
+#yna-clinic-panel .ync-legend-note{flex-basis:100%;color:#b4a7c5;}
+#yna-clinic-panel .ync-view-controls{border:0;border-top:1px solid #392e48;border-radius:0;background:none;margin:12px 0 0;padding:10px 0 0;}
+#yna-clinic-panel .ync-view-grid{gap:5px;margin-top:6px;}
+#yna-clinic-panel .ync-view-grid button{min-height:32px;font-size:10.5px!important;border-radius:6px;}
+#yna-clinic-panel .ync-back{margin-top:7px;min-height:30px;}
+#yna-clinic-panel .ync-context-tags{gap:5px;margin-top:6px;}
+#yna-clinic-panel .ync-full-context{margin:9px 0 3px;font-size:11.5px;}
+#yna-clinic-panel .ync-cerebellum-note{font-size:11px;font-style:normal;}
+#yna-clinic-panel details{margin:12px 0 0;padding:10px 0 0;border-color:#392e48;}
+#yna-clinic-panel details summary{font-size:13px;line-height:1.5;color:#e0d0fa;}
+#yna-clinic-panel details summary .ync-label{float:right;margin-top:3px;}
+#yna-clinic-panel details h3{font-size:12px;margin:11px 0 4px;}
+#yna-clinic-panel .ync-paper{padding:9px 0;}
+#yna-clinic-panel .ync-paper small{overflow-wrap:anywhere;}
+#yna-clinic-panel .ync-disclaimer{border:0;border-top:1px solid #392e48;background:none;padding:10px 0 0;border-radius:0;font-size:10.5px;line-height:1.5;margin-top:12px;}
+#yna-clinic-panel .ync-disclaimer p{margin:4px 0 0;}
+#yna-clinic-panel input:focus-visible,#yna-clinic-panel summary:focus-visible{outline:2px solid #c3b1ff;outline-offset:3px;}
+@media(max-width:900px){
+ #brain-atlas-app-shell.yna-clinic-open .ba-v163-viewer{height:46dvh!important;min-height:260px!important;}
+ #brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{min-height:0!important;}
+ #yna-clinic-panel .ync-scroll{padding:17px 16px 22px!important;scrollbar-gutter:auto;}
+ #yna-clinic-panel .ync-stage-btn,#yna-clinic-panel .ync-action{min-height:40px;}
+ #yna-clinic-panel .ync-region{min-height:36px;}
+ #yna-clinic-panel .ync-switches .ync-switch{min-height:38px;}
+}
+@media(max-width:360px){#yna-clinic-panel .ync-switches{grid-template-columns:1fr;}#yna-clinic-panel h2{font-size:26px;}}
+
+/* v12.5.7 — quiet Clinic-only layout; no anatomical or pathology-data changes. */
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{grid-template-columns:minmax(0,1fr) clamp(320px,25vw,390px)!important;}
+#brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{background:#1b1528!important;border-left-color:rgba(180,158,211,.14)!important;}
+#yna-clinic-panel .ync-scroll{padding:24px 23px 24px!important;font-family:system-ui,sans-serif;}
+#yna-clinic-panel .ync-header{padding:0 0 15px;}
+#yna-clinic-panel .ync-header>.ync-eyebrow:first-child{font-size:11px;font-weight:550;letter-spacing:0;text-transform:none;color:#b4a7d6;}
+#yna-clinic-panel h2{font:650 27px/1.15 system-ui,sans-serif!important;letter-spacing:-.035em;margin:7px 0 10px;}
+#yna-clinic-panel .ync-lead,#yna-clinic-panel .ync-copy{font-size:13px;line-height:1.5;color:#d9d0e3!important;}
+#yna-clinic-panel .ync-controls{border:0;padding:0;}
+#yna-clinic-panel .ync-stage-btn{min-height:39px;font-size:12px;border-radius:9px;background:#272035;border-color:#39304a;font-weight:550;}
+#yna-clinic-panel .ync-stage-btn[aria-pressed=true]{background:#b0a7f5;border-color:#b0a7f5;color:#1b152b;}
+#yna-clinic-panel .ync-actions{display:flex;gap:8px;margin:10px 0 12px;}
+#yna-clinic-panel .ync-action{min-height:34px;font-size:12px;border-radius:8px;padding:6px 11px;}
+#yna-clinic-panel #ync-restart{border:0;background:transparent;color:#c2b6d2;font-weight:500;}
+#yna-clinic-panel #ync-timeline{height:3px;background:linear-gradient(to right,#b0a7f5 var(--ync-progress,0%),#41354d var(--ync-progress,0%));}
+#yna-clinic-panel #ync-timeline::-webkit-slider-thumb{height:12px;width:12px;background:#c0b5ff;box-shadow:none;border:0;}
+#yna-clinic-panel #ync-timeline::-moz-range-thumb{height:12px;width:12px;background:#c0b5ff;border:0;}
+#yna-clinic-panel .ync-scrub{padding:4px 3px;margin:0;}
+#yna-clinic-panel .ync-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+#yna-clinic-panel .ync-switches{display:block;margin:9px 0 0;}
+#yna-clinic-panel .ync-switches .ync-switch{align-items:center;font-size:12px;font-weight:500;gap:9px;min-height:27px;padding:4px 0;}
+#yna-clinic-panel #ync-transparency{appearance:none;-webkit-appearance:none;flex:0 0 30px;width:30px;height:17px;border-radius:99px;background:#4c435c;border:0;position:relative;cursor:pointer;margin:0;}
+#yna-clinic-panel #ync-transparency::after{content:"";position:absolute;left:3px;top:3px;width:11px;height:11px;background:#e3dcef;border-radius:50%;}
+#yna-clinic-panel #ync-transparency:checked{background:#a69aef;}
+#yna-clinic-panel #ync-transparency:checked::after{transform:translateX(13px);background:#221a35;}
+#yna-clinic-panel .ync-stagehead{background:none;border:0;padding:0;border-radius:0;margin:17px 0 0;}
+#yna-clinic-panel .ync-stagehead .ync-eyebrow{font:600 11.5px/1.4 system-ui;color:#b6a5d7;letter-spacing:0;text-transform:none;}
+#yna-clinic-panel .ync-stagehead strong{font-size:14px;font-weight:650;margin:4px 0 3px;}
+#yna-clinic-panel .ync-section{border:0;padding:0;margin:15px 0 0;}
+#yna-clinic-panel .ync-section h3{font-size:12px;font-weight:650;color:#b7a7d0;line-height:1.4;margin:0 0 4px;}
+#yna-clinic-panel .ync-regions{gap:6px;}
+#yna-clinic-panel .ync-region{background:transparent;border:1px solid #443654;border-radius:999px;padding:5px 9px;font-size:11.5px;min-height:26px;color:#e0d5ed;}
+#yna-clinic-panel .ync-region[hidden],#yna-clinic-panel .ync-more-regions[hidden]{display:none!important;}
+#yna-clinic-panel .ync-more-regions{border:0;background:none;color:#bcaff0;font-size:12px;padding:7px 0 0;}
+#yna-clinic-panel .ync-region[aria-pressed=true]{background:#24434b;color:#c1fcff;border-color:#70d4d6;}
+#yna-clinic-panel .ync-legend{font-size:10.5px;color:#b8a9ca;gap:4px 10px;margin:10px 0 0;}
+#yna-clinic-panel .ync-legend-note{display:none;}
+#yna-clinic-panel details{padding:10px 0 0;margin:13px 0 0;border-color:rgba(180,158,211,.15);}
+#yna-clinic-panel details summary{font-weight:550;color:#c6b7dc;font-size:12px;}
+#yna-clinic-panel .ync-secondary .ync-auto-switch{background:none;font-weight:500;padding:8px 0 0;}
+#yna-clinic-panel .ync-secondary small{display:block;font-size:10px;color:#b6a7ca;}
+#yna-clinic-panel .ync-disclaimer{color:#b5a6c5;font-size:11px;}
+#brain-atlas-app-shell.yna-clinic-open #f139-csf,#brain-atlas-app-shell.yna-clinic-open #ba-status,#brain-atlas-app-shell.yna-clinic-open .ync-overlay-chip,#brain-atlas-app-shell.yna-clinic-open #fold89-depth-directions,#brain-atlas-app-shell.yna-clinic-open #ba-label-layer,#brain-atlas-app-shell.yna-clinic-open #ba-hover-label{display:none!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-orientation{font:500 10px/1.3 system-ui!important;letter-spacing:0!important;opacity:.55!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-stage-top{opacity:.55!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-dock{max-width:calc(100% - 20px)!important;width:max-content!important;gap:3px!important;padding:4px 6px!important;border-radius:9px!important;box-shadow:none!important;background:rgba(20,13,32,.72)!important;border-color:rgba(170,139,219,.18)!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-dock button{font:500 11px/1.25 system-ui!important;min-height:28px!important;padding:5px 7px!important;}
+.ync-anatomical-labels path{stroke-width:.85;opacity:.8;}
+.ync-anatomical-tag{font:550 11px/1.3 system-ui,sans-serif;padding:3px 6px;border-radius:5px;}
+html body #brain-atlas-app-shell.yna-clinic-open .yna-main-nav button[data-yna-nav="brain"]{background:transparent!important;border-color:transparent!important;color:var(--yna-muted,#b9adca)!important;}
+@media(max-width:900px){#yna-clinic-panel .ync-scroll{padding:18px 17px 24px!important;}#yna-clinic-panel .ync-region{min-height:34px;}#yna-clinic-panel .ync-stage-btn,#yna-clinic-panel .ync-action{min-height:40px;}#brain-atlas-app-shell.yna-clinic-open .ba-v163-dock{max-width:calc(100% - 16px)!important;}}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-stage .ba-v163-orientation{opacity:.52!important;}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-dock button{height:auto!important;}
+
+/* v12.5.8 — reference-led Alzheimer panel, scoped to Clinic. */
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{grid-template-columns:minmax(0,1fr) clamp(330px,25vw,390px)!important;}
+#brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{align-self:stretch!important;width:auto!important;height:calc(100% - 24px)!important;max-height:calc(100% - 24px)!important;margin:12px 12px 12px 0!important;border:1px solid #382d46!important;border-radius:17px!important;background:#191424!important;box-shadow:none!important;}
+#yna-clinic-panel .ync-scroll{padding:25px 25px 22px!important;scrollbar-gutter:auto;}
+#yna-clinic-panel .ync-header{padding:0 0 13px;}
+#yna-clinic-panel .ync-header>.ync-eyebrow:first-child{font-size:12px;font-weight:600;color:#b2acf4;line-height:1.4;}
+#yna-clinic-panel h2{font:700 28px/1.14 system-ui,sans-serif!important;margin:9px 0 11px;letter-spacing:-.035em;}
+#yna-clinic-panel .ync-lead{font-size:12.5px;line-height:1.5;color:#bdb3cd!important;}
+#yna-clinic-panel .ync-stages{gap:6px;}
+#yna-clinic-panel .ync-stage-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:6px 3px;border-radius:10px;background:#251e34;border-color:#3d3350;color:#c2b8d4;line-height:1.2;}
+#yna-clinic-panel .ync-stage-kicker{font-size:11px;font-weight:500;}
+#yna-clinic-panel .ync-stage-value{font-size:12px;font-weight:650;}
+#yna-clinic-panel .ync-stage-btn[aria-pressed=true]{background:#a9a8fa;border-color:#a9a8fa;color:#19142a;box-shadow:none;}
+#yna-clinic-panel .ync-actions{margin:11px 0 10px;gap:8px;flex-wrap:wrap;}
+#yna-clinic-panel .ync-action{min-height:36px;}
+#yna-clinic-panel .ync-action.primary{background:#a9a8fa;border-color:#a9a8fa;font-weight:700;}
+#yna-clinic-panel .ync-scrub{padding:5px 2px;}
+#yna-clinic-panel .ync-switches{margin:5px 0 0;}
+#yna-clinic-panel .ync-switches .ync-switch{color:#c9c0d7;font-weight:450;min-height:28px;}
+#yna-clinic-panel #ync-transparency:checked{background:#a9a8fa;}
+#yna-clinic-panel #ync-transparency:checked::after{background:#fff;}
+#yna-clinic-panel .ync-stagehead{margin:12px 0 0;}
+#yna-clinic-panel .ync-stagehead h3,#yna-clinic-panel .ync-section h3{font:650 12px/1.4 system-ui,sans-serif;letter-spacing:0;color:#b0a4c4;margin:0 0 4px;}
+#yna-clinic-panel .ync-copy{font-size:13px;line-height:1.52;color:#e0d7e9!important;margin:0;}
+#yna-clinic-panel .ync-section{margin:13px 0 0;}
+#yna-clinic-panel .ync-regions{gap:5px;}
+#yna-clinic-panel .ync-region{font-size:11.5px;line-height:1.3;color:#d1c6df;min-height:27px;padding:5px 9px;border-color:#40334f;background:transparent;}
+#yna-clinic-panel .ync-region[aria-pressed=true]{color:#c1fcff;background:#24434b;border-color:#70d4d6;}
+#yna-clinic-panel .ync-more-regions{padding:5px 0 0;font-size:11.5px;}
+#yna-clinic-panel .ync-legend{margin:10px 0 0;font-size:10.5px;}
+#yna-clinic-panel .ync-dot{box-shadow:none;}
+#yna-clinic-panel .ync-disclaimer{margin:13px 0 0;padding:11px 0 0;border-color:#382d46;color:#ab9fbd;font-size:11px;line-height:1.5;}
+#yna-clinic-panel .ync-disclaimer strong{font-weight:600;}
+#yna-clinic-panel details{margin:10px 0 0;padding:9px 0 0;}
+#yna-clinic-panel details summary{color:#c2b7d6;}
+@media(max-width:900px){
+ #brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{width:calc(100% - 24px)!important;height:auto!important;max-height:none!important;margin:12px!important;border:1px solid #382d46!important;border-radius:15px!important;}
+ #yna-clinic-panel .ync-scroll{padding:20px 19px 24px!important;}
+ #yna-clinic-panel .ync-region{min-height:34px;}
+ #yna-clinic-panel .ync-action{min-height:40px;}
+}
+@media(max-width:360px){#yna-clinic-panel .ync-scroll{padding:17px 13px 20px!important;}#yna-clinic-panel h2{font-size:25px!important;}}
+
+/* v12.5.9 — qualitative morphology cues, not tau legend colours */
+#yna-clinic-panel .ync-size-change{color:#e7c181;font-size:10.5px;font-weight:650;white-space:nowrap;margin-left:3px;}

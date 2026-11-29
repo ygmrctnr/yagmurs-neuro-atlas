@@ -1,0 +1,2786 @@
+{
+  "entries": {
+    "hippocampus": {
+      "title": "Hippocampus",
+      "summary": "A curved medial-temporal formation that is central to episodic/declarative memory, spatial-context representation, and the organization of experiences across time.",
+      "where": "Medial temporal lobe, extending along the floor of the temporal horn of the lateral ventricle; posterior to the amygdala and continuous with parahippocampal-entorhinal circuitry.",
+      "roles": [
+        "Formation and retrieval of episodic and declarative memories",
+        "Spatial and contextual representation, including relational mapping",
+        "Rapid binding of distributed features of an experience",
+        "Interaction with neocortex during memory consolidation and abstraction"
+      ],
+      "connections": [
+        "Entorhinal cortex",
+        "Parahippocampal cortex",
+        "Amygdala",
+        "Fornix",
+        "Septal region",
+        "Prefrontal cortex",
+        "Posterior association cortex"
+      ],
+      "subdivisions": [
+        "Dentate gyrus",
+        "CA3",
+        "CA2",
+        "CA1",
+        "Subiculum"
+      ],
+      "deeper": [
+        "The hippocampal formation is not a homogeneous unit. Dentate gyrus, CA fields and subiculum differ in cytoarchitecture, connectivity and computation."
+      ],
+      "clinical": "Hippocampal injury can produce severe anterograde memory impairment. The structure is also central to temporal-lobe epilepsy and is vulnerable in Alzheimer disease and hypoxic injury, although imaging findings must always be interpreted in clinical context.",
+      "papers": [
+        "cortex_network",
+        "hippocampus"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "amygdala": {
+      "title": "Amygdala",
+      "summary": "A medial-temporal nuclear complex that helps assign biological and motivational significance to sensory events and coordinates learning, memory, autonomic responses and adaptive behavior.",
+      "where": "Anterior medial temporal lobe, immediately anterior and superior to the hippocampal head, near the temporal horn and uncus.",
+      "roles": [
+        "Learning the predictive significance of threat and reward cues",
+        "Modulation of memory by emotional or motivational salience",
+        "Coordination of autonomic and endocrine responses with behavioral state",
+        "Social and affective evaluation within distributed cortical-subcortical networks"
+      ],
+      "connections": [
+        "Hippocampus",
+        "Orbitofrontal / medial PFC",
+        "Insula",
+        "Hypothalamus",
+        "BNST",
+        "Ventral striatum",
+        "Temporal association cortex",
+        "Brainstem"
+      ],
+      "subdivisions": [
+        "Basolateral complex",
+        "Centromedial group",
+        "Cortical / superficial nuclei"
+      ],
+      "deeper": [
+        "The amygdala is a collection of nuclei rather than a single uniform structure. Basolateral, centromedial and superficial/cortical groups have different afferent and efferent patterns.",
+        "Major output routes include the stria terminalis and ventral amygdalofugal pathways; connectivity also reaches hippocampal, prefrontal, striatal, hypothalamic and brainstem systems."
+      ],
+      "clinical": "Amygdala circuitry is studied in anxiety, trauma-related disorders, temporal-lobe epilepsy and affective illness. These associations are network-level and do not make amygdala size or activity a standalone diagnosis.",
+      "papers": [
+        "cortex_network",
+        "amygdala"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "bed nucleus of the stria terminalis": {
+      "summary": "Part of the extended amygdala linking sustained threat evaluation with autonomic and hormonal stress responses.",
+      "where": "Anterior basal forebrain near the anterior commissure, caudate and stria terminalis.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "basal_cholinergic",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Part of the extended amygdala linking sustained threat evaluation with autonomic and hormonal stress responses."
+      ],
+      "clinical": "Stress and anxiety-circuit research; a structural atlas label cannot diagnose psychiatric illness.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "caudate nucleus": {
+      "title": "Caudate Nucleus",
+      "summary": "A C-shaped component of the dorsal striatum that integrates association-cortical signals with action selection, learning and goal-directed behavior.",
+      "where": "Along the lateral wall of the lateral ventricle; the enlarged head lies anteriorly, followed by body and tail.",
+      "roles": [
+        "Goal-directed action selection and action–outcome learning",
+        "Cognitive control and reinforcement-based learning",
+        "Participation in oculomotor, associative and motor corticostriatal loops"
+      ],
+      "connections": [
+        "Prefrontal & association cortex",
+        "Thalamus",
+        "Globus pallidus",
+        "Substantia nigra",
+        "Putamen / striatum"
+      ],
+      "subdivisions": [
+        "Head",
+        "Body",
+        "Tail"
+      ],
+      "deeper": [
+        "The caudate and putamen together form the dorsal striatum, but their cortical inputs and functional weighting differ.",
+        "Its C-shaped course closely follows the lateral ventricle, with the tail curving into the temporal region toward the amygdala."
+      ],
+      "clinical": "Caudate dysfunction is relevant to disorders affecting frontostriatal circuits, including Huntington disease and several cognitive/behavioral syndromes.",
+      "papers": [
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "putamen": {
+      "title": "Putamen",
+      "summary": "The lateral component of the dorsal striatum, strongly engaged by sensorimotor corticostriatal circuits and skill- and habit-related action processing.",
+      "where": "Lateral to the globus pallidus and medial to the external capsule; together with the pallidum it forms the lentiform nucleus.",
+      "roles": [
+        "Sensorimotor integration and movement-related basal-ganglia processing",
+        "Motor skill learning and automatization",
+        "Stimulus–response and habit-related learning"
+      ],
+      "connections": [
+        "Motor & premotor cortex",
+        "Somatosensory cortex",
+        "Globus pallidus",
+        "Substantia nigra",
+        "Thalamic circuits"
+      ],
+      "subdivisions": [
+        "Anterior associative territory",
+        "Posterior sensorimotor territory"
+      ],
+      "deeper": [
+        "The putamen is continuous anteriorly with the caudate through striatal bridges and ventrally with the nucleus accumbens.",
+        "Posterior putamen is especially associated with established sensorimotor and habitual action representations."
+      ],
+      "clinical": "Putaminal circuits are strongly affected in movement disorders including Parkinson and Huntington disease and are also studied in habit-related behavior.",
+      "papers": [
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "globus pallidus": {
+      "title": "Globus Pallidus",
+      "summary": "A pallidal complex positioned medial to the putamen that contains major intrinsic and output nodes of basal-ganglia circuitry.",
+      "where": "Medial to the putamen within the lentiform nucleus and lateral to the internal capsule.",
+      "roles": [
+        "Regulation of basal-ganglia output and action selection",
+        "GPe-mediated coordination of indirect-pathway and recurrent basal-ganglia signals",
+        "GPi-mediated inhibitory output toward thalamic and brainstem targets"
+      ],
+      "connections": [
+        "Putamen / striatum",
+        "Subthalamic nucleus",
+        "Thalamus",
+        "Substantia nigra",
+        "Motor cortical loops"
+      ],
+      "subdivisions": [
+        "External segment (GPe)",
+        "Internal segment (GPi)"
+      ],
+      "deeper": [
+        "GPe is now understood as an active, heterogeneous hub rather than a passive relay in the indirect pathway.",
+        "GPi is one of the principal basal-ganglia output nuclei and exerts tonic inhibitory influence on thalamocortical motor circuits."
+      ],
+      "clinical": "The pallidum is central to the pathophysiology and neuromodulation of movement disorders; GPi is a major DBS target.",
+      "papers": [
+        "globus_pallidus",
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "subthalamic nucleus": {
+      "title": "Subthalamic Nucleus",
+      "summary": "A small glutamatergic diencephalic nucleus that powerfully regulates basal-ganglia output and participates in motor, cognitive and limbic action-control circuits.",
+      "where": "Ventral to the thalamus, medial to the internal capsule and dorsolateral to the substantia nigra.",
+      "roles": [
+        "Excitatory drive to pallidal and nigral output pathways",
+        "Rapid action suppression and conflict-related control",
+        "Motor, associative and limbic basal-ganglia processing"
+      ],
+      "connections": [
+        "Globus pallidus",
+        "Substantia nigra",
+        "Motor / prefrontal cortex via hyperdirect pathways",
+        "Striatum-related basal ganglia loops"
+      ],
+      "subdivisions": [
+        "Motor-associated dorsolateral territory",
+        "Associative territory",
+        "Limbic-associated anteromedial territory — boundaries are graded, not absolute"
+      ],
+      "deeper": [
+        "Human STN has molecular and connectional heterogeneity rather than three perfectly separated compartments.",
+        "The hyperdirect cortico-STN pathway allows rapid cortical influence on basal-ganglia output."
+      ],
+      "clinical": "STN is a major deep-brain-stimulation target in Parkinson disease and is also studied in other neurological and neuropsychiatric indications.",
+      "papers": [
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "substantia nigra": {
+      "title": "Substantia Nigra",
+      "summary": "A midbrain complex with dopaminergic and GABAergic divisions that links basal-ganglia motor, cognitive and reward circuits.",
+      "where": "Ventral midbrain, dorsal to the cerebral peduncles and inferior to the subthalamic nucleus.",
+      "roles": [
+        "SNc dopamine modulation of dorsal striatum",
+        "SNr inhibitory basal-ganglia output to thalamic and brainstem targets",
+        "Motor learning, salience and value-related processing through distinct circuits"
+      ],
+      "connections": [
+        "Caudate & putamen",
+        "Subthalamic nucleus",
+        "Globus pallidus",
+        "Thalamus / superior colliculus",
+        "Midbrain and limbic circuits"
+      ],
+      "subdivisions": [
+        "Pars compacta (SNc)",
+        "Pars reticulata (SNr)"
+      ],
+      "deeper": [
+        "SNc and SNr differ in neurotransmitter phenotype, connectivity and circuit role.",
+        "Human substantia nigra contains additional cellular and molecular heterogeneity beyond the classic compacta/reticulata distinction."
+      ],
+      "clinical": "Degeneration of dopaminergic SNc neurons is a defining pathological feature of Parkinson disease.",
+      "papers": [
+        "basal_circuit",
+        "dopamine"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "nucleus accumbens": {
+      "title": "Nucleus Accumbens",
+      "summary": "A ventral-striatal structure that integrates limbic, cortical and dopaminergic signals to shape motivation, reinforcement and action vigor.",
+      "where": "Ventral junction of the head of the caudate and putamen, beneath the anterior limb of the internal capsule.",
+      "roles": [
+        "Reward and aversion processing",
+        "Motivational salience and reinforcement learning",
+        "Translation of motivational state into action"
+      ],
+      "connections": [
+        "Prefrontal cortex",
+        "Amygdala",
+        "Hippocampus",
+        "VTA / midbrain dopamine system",
+        "Ventral pallidum"
+      ],
+      "subdivisions": [
+        "Core",
+        "Shell"
+      ],
+      "deeper": [
+        "NAc receives convergent glutamatergic limbic/cortical input and dense dopaminergic modulation from ventral midbrain."
+      ],
+      "clinical": "Accumbens circuitry is intensively studied in addiction, depression and other disorders of motivation and reinforcement, but no single accumbens signal is diagnostically specific.",
+      "papers": [
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "ventral pallidum": {
+      "title": "Ventral Pallidum",
+      "summary": "A ventral basal-ganglia hub that receives major nucleus-accumbens output and participates in reward, motivation, aversion and limbic–motor integration.",
+      "where": "Ventral to the dorsal pallidum, posterior/medial to the nucleus accumbens and within the basal forebrain–ventral striatal transition.",
+      "roles": [
+        "Reward and motivational processing",
+        "Integration of accumbens output with downstream motor/limbic systems",
+        "Regulation of reinforcement, aversion and action vigor"
+      ],
+      "connections": [
+        "Nucleus accumbens",
+        "Ventral tegmental area",
+        "Hypothalamus",
+        "Mediodorsal thalamus",
+        "Lateral habenula / brainstem networks"
+      ],
+      "subdivisions": [
+        "Ventromedial and dorsolateral territories are commonly described in circuit literature"
+      ],
+      "deeper": [
+        "Ventral pallidum is heterogeneous in cell type and projection pattern and should not be treated as one uniform relay."
+      ],
+      "clinical": "Ventral pallidal circuits are studied in substance-use and mood disorders; most mechanistic evidence derives from animal circuit studies.",
+      "papers": [
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "central sulcus": {
+      "title": "Central sulcus",
+      "summary": "The central sulcus forms the major anatomical boundary between the frontal and parietal lobes. Primary motor cortex lies mainly on its anterior bank and primary somatosensory cortex on its posterior bank.",
+      "where": "A prominent sulcus on the lateral cerebral surface between the precentral and postcentral gyri.",
+      "roles": [
+        "Landmark separating primary motor and somatosensory cortices",
+        "Major boundary between frontal and parietal lobes",
+        "Highly reproducible sensorimotor landmark despite individual variation"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Its surface course varies between people, but deep morphology contains relatively consistent landmarks related to the sensorimotor representation.",
+        "The precentral gyrus lies immediately anterior; the postcentral gyrus lies immediately posterior."
+      ],
+      "clinical": "An important landmark for identifying motor and somatosensory cortex during structural imaging and surgical planning.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Structure of the human sensorimotor system I: morphology and cytoarchitecture of the central sulcus",
+          "citation": "Cerebral Cortex · 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9023429/",
+          "note": "Human anatomical study relating central-sulcus morphology to primary motor and somatosensory cytoarchitecture."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "lateral (sylvian) fissure": {
+      "title": "Lateral (Sylvian) fissure",
+      "summary": "The lateral fissure is one of the most distinctive landmarks of the cerebral surface. Opening it exposes the insula and major vessels of the Sylvian cistern.",
+      "where": "A deep fissure on the lateral hemisphere separating temporal cortex from the frontal and parietal opercula.",
+      "roles": [
+        "Separates temporal lobe from frontal and parietal opercula",
+        "Provides the surface corridor overlying the insula",
+        "Important anatomical landmark for perisylvian language and vascular anatomy"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "The superficial fissure includes a stem and anterior horizontal, anterior ascending and posterior rami.",
+        "The insula lies deep to the opercula within the fissure."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "superior temporal sulcus": {
+      "title": "Superior temporal sulcus",
+      "summary": "The superior temporal sulcus is a major longitudinal landmark of lateral temporal cortex and borders cortical territories involved in auditory, language and socially relevant perceptual processing.",
+      "where": "Runs along the lateral temporal lobe inferior to the superior temporal gyrus.",
+      "roles": [
+        "Separates superior and middle temporal gyri along much of its course",
+        "Useful landmark for lateral temporal association cortex",
+        "Adjacent cortex participates in multimodal auditory and social-perceptual processing"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "The sulcus is anatomically variable and its posterior extent approaches temporoparietal association regions.",
+        "Functional assignments belong to the surrounding cortex rather than to the groove itself."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Anatomy of the Cerebral Cortex, Lobes, and Cerebellum",
+          "citation": "Neuroimaging Clinics of North America · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35843656/",
+          "note": "Overview of the major temporal-lobe sulci and cortical landmarks."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "intraparietal sulcus": {
+      "title": "Intraparietal sulcus",
+      "summary": "The intraparietal sulcus is an important parietal landmark. Surrounding cortex participates in visuospatial attention, sensorimotor transformations and several forms of quantity processing.",
+      "where": "A long sulcus of lateral parietal cortex separating superior and inferior parietal territories.",
+      "roles": [
+        "Separates major superior and inferior parietal territories",
+        "Landmark for visuospatial and sensorimotor association cortex",
+        "Intraparietal cortex is repeatedly implicated in numerical magnitude processing"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Functional effects attributed to “IPS” often refer to cortical banks and nearby parietal areas rather than the sulcal fundus alone."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "precentral sulcus": {
+      "title": "Precentral sulcus",
+      "summary": "The precentral sulcus marks the anterior side of the precentral gyrus and helps localize primary motor and premotor territories.",
+      "where": "Immediately anterior to the precentral gyrus on the lateral frontal lobe.",
+      "roles": [
+        "Anterior landmark of the precentral gyrus",
+        "Helps define motor and premotor cortical anatomy",
+        "Useful surgical and imaging landmark near frontal motor regions"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Destrieux separates superior and inferior parts of the precentral sulcus.",
+        "The precise relation between sulcal branches and functional motor maps varies across individuals."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Anatomy of the Cerebral Cortex, Lobes, and Cerebellum",
+          "citation": "Neuroimaging Clinics of North America · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35843656/",
+          "note": "Imaging review of major frontal landmarks including the precentral region."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "postcentral sulcus": {
+      "title": "Postcentral sulcus",
+      "summary": "The postcentral sulcus marks the posterior boundary of much of the postcentral gyrus, which contains primary somatosensory cortex.",
+      "where": "Posterior to the postcentral gyrus in lateral parietal cortex.",
+      "roles": [
+        "Posterior landmark of the postcentral gyrus",
+        "Helps localize primary somatosensory cortical anatomy",
+        "Part of the central sensorimotor sulcal pattern"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "The relationship between gross sulcal morphology and cytoarchitectonic boundaries is close but not perfectly identical across individuals."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Structure of the human sensorimotor system I: morphology and cytoarchitecture of the central sulcus",
+          "citation": "Cerebral Cortex · 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9023429/",
+          "note": "Detailed anatomical context for the sensorimotor cortex surrounding the central region."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "superior frontal sulcus": {
+      "title": "Superior frontal sulcus",
+      "summary": "The superior frontal sulcus is a stable macroscopic landmark used to organize dorsal frontal anatomy, although its branches and continuity vary between individuals.",
+      "where": "A longitudinal sulcus of the frontal lobe between superior and middle frontal gyri.",
+      "roles": [
+        "Separates superior and middle frontal gyri along much of its course",
+        "Landmark for dorsal frontal association and premotor anatomy"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Sulcal landmarks provide reproducible anatomical reference, but functional borders do not map one-to-one onto a single visible groove."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Anatomy of the Cerebral Cortex, Lobes, and Cerebellum",
+          "citation": "Neuroimaging Clinics of North America · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35843656/",
+          "note": "Overview of frontal gyri and sulcal landmarks."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "inferior frontal sulcus": {
+      "title": "Inferior frontal sulcus",
+      "summary": "The inferior frontal sulcus is a major lateral frontal landmark. In the Destrieux parcellation it is represented by S_front_inf and helps define the superior border of much of the inferior frontal gyrus.",
+      "where": "A longitudinal sulcus on the lateral frontal lobe separating inferior frontal cortex from the middle frontal gyrus.",
+      "roles": [
+        "Separates inferior and middle frontal cortical territories along much of its course",
+        "Useful landmark for lateral prefrontal and language-related anatomy",
+        "Provides a reproducible macroscopic reference despite individual branching variation"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Functional borders in inferior frontal cortex do not map one-to-one onto the visible sulcus."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Anatomy of the Cerebral Cortex, Lobes, and Cerebellum",
+          "citation": "Neuroimaging Clinics of North America · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35843656/",
+          "note": "Imaging-oriented review of major frontal gyri and sulci."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "calcarine sulcus": {
+      "title": "Calcarine sulcus",
+      "summary": "The calcarine sulcus is the principal anatomical landmark of primary visual cortex. V1 occupies much of the cortical banks surrounding the sulcus.",
+      "where": "A deep anteroposterior sulcus on the medial surface of the occipital lobe.",
+      "roles": [
+        "Separates cuneus from lingual gyrus on medial occipital cortex",
+        "Primary visual cortex lies largely along its banks",
+        "Major landmark for retinotopic visual mapping"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "The mapping between sulcal geometry and retinotopic organization is strong but individual anatomy still varies.",
+        "Posterior termination and nearby retrocalcarine anatomy differ among individuals."
+      ],
+      "clinical": "Damage around the calcarine cortex can cause visual-field deficits; individual retinotopic maps vary.",
+      "papers": [
+        "cortex_function",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "The retrocalcarine sulcus maps different retinotopic representations in macaques and humans",
+          "citation": "Brain Structure and Function · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34921348/",
+          "note": "Links calcarine-region folding landmarks to retinotopic organization."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "parieto-occipital sulcus": {
+      "title": "Parieto-occipital sulcus",
+      "summary": "The parieto-occipital sulcus is a major medial hemispheric landmark and an important anatomical boundary between parietal and occipital lobes.",
+      "where": "A deep medial sulcus separating parietal and occipital cortex, meeting the calcarine sulcus posteriorly.",
+      "roles": [
+        "Medial boundary between parietal and occipital lobes",
+        "Landmark adjoining the calcarine sulcus",
+        "Useful orientation landmark in medial neuroanatomy"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Its appearance is clearest on the medial surface and can be difficult to appreciate from a pure lateral view."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Anatomy of the Cerebral Cortex, Lobes, and Cerebellum",
+          "citation": "Neuroimaging Clinics of North America · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35843656/",
+          "note": "Imaging-oriented overview of major lobar and sulcal boundaries."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "marginal ramus of the cingulate sulcus": {
+      "title": "Marginal ramus of the cingulate sulcus",
+      "summary": "The marginal ramus is a medial cortical landmark formed by the ascending terminal part of the cingulate sulcus. In the Destrieux atlas it is labeled S_cingul-Marginalis.",
+      "where": "A superiorly directed terminal branch of the cingulate sulcus on the medial surface near the paracentral lobule.",
+      "roles": [
+        "Medial landmark near the paracentral lobule",
+        "Helps delimit medial frontal and parietal cortical anatomy",
+        "Useful orientation feature in medial hemispheric views"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "Its exact course and relationship to adjacent paracentral sulci varies between individuals.",
+        "It is best assessed from a medial rather than lateral view."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "inferior temporal sulcus": {
+      "title": "Inferior temporal sulcus",
+      "summary": "The inferior temporal sulcus is an anatomical landmark of ventral-lateral temporal cortex, adjacent to regions participating in high-level visual object processing.",
+      "where": "A longitudinal sulcus along inferior-lateral temporal cortex, between middle and inferior temporal territories.",
+      "roles": [
+        "Separates portions of middle and inferior temporal cortex",
+        "Landmark for ventral visual association cortex"
+      ],
+      "connections": [],
+      "subdivisions": [],
+      "deeper": [
+        "The exact course can be interrupted and variable between individuals; surrounding functional territories extend beyond the groove itself."
+      ],
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "papers": [
+        "cortex_function",
+        "cortical_folding",
+        "folding"
+      ],
+      "further": [
+        {
+          "title": "Anatomy of the Cerebral Cortex, Lobes, and Cerebellum",
+          "citation": "Neuroimaging Clinics of North America · 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35843656/",
+          "note": "Review of temporal cortical anatomy and its principal sulci."
+        }
+      ],
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "A valley between cortical folds: useful as an anatomical landmark, but not a rigid border of a single cognitive function."
+    },
+    "thalamus": {
+      "title": "Thalamus",
+      "summary": "A paired collection of diencephalic nuclei that mediates cortical–subcortical communication rather than acting as a simple passive relay.",
+      "where": "On either side of the third ventricle, superior to the midbrain and medial to the internal capsule.",
+      "roles": [
+        "Routes and transforms most sensory information reaching cortex, with olfaction as the classic exception.",
+        "Participates in motor loops linking cortex with basal ganglia and cerebellum.",
+        "Contributes to arousal, attention, cognition and large-scale cortical state regulation."
+      ],
+      "connections": [
+        "Cerebral cortex",
+        "Basal ganglia",
+        "Cerebellum",
+        "Brainstem"
+      ],
+      "subdivisions": [
+        "Anterior nuclear group",
+        "Mediodorsal nucleus",
+        "Pulvinar",
+        "Ventral motor nuclei",
+        "Lateral and medial geniculate nuclei"
+      ],
+      "deeper": [],
+      "clinical": "Thalamic lesions can produce sensory, motor, arousal, memory or cognitive deficits depending on the nuclei and vascular territory involved.",
+      "papers": [
+        "thalamus_circuit",
+        "thalamus"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "ventral diencephalic region": {
+      "title": "Ventral diencephalic region",
+      "summary": "A broad FreeSurfer segmentation compartment inferior to the thalamus; it should not be interpreted as one discrete anatomical nucleus.",
+      "where": "Ventral to the thalamus, spanning tissue around hypothalamic, subthalamic and adjacent ventral diencephalic territory.",
+      "roles": [
+        "Provides a reproducible macroscopic segmentation label for ventral diencephalic tissue.",
+        "Acts as a spatial orientation compartment in this atlas rather than a nucleus-level functional unit."
+      ],
+      "connections": [
+        "Thalamus",
+        "Hypothalamic territory",
+        "Subthalamic region",
+        "Brainstem",
+        "Basal ganglia"
+      ],
+      "subdivisions": [
+        "No nucleus-level subdivision is claimed from this aseg label."
+      ],
+      "deeper": [],
+      "clinical": "Because VentralDC is a composite segmentation label, there is no single VentralDC clinical syndrome; interpretation should be tied to the specific underlying anatomy.",
+      "papers": [
+        "thalamus_circuit",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "corpus callosum": {
+      "title": "Corpus callosum",
+      "summary": "The principal commissural white-matter bundle linking homologous and heterologous cortical territories across the two cerebral hemispheres.",
+      "where": "At the cerebral midline, arching above the lateral ventricles and diencephalon beneath the cingulate region.",
+      "roles": [
+        "Supports interhemispheric transfer and coordination of cortical information.",
+        "Links distributed sensory, motor, association and higher-order cortical systems.",
+        "Provides a major structural route for bilateral integration."
+      ],
+      "connections": [
+        "Left cerebral hemisphere",
+        "Right cerebral hemisphere",
+        "Cingulate region",
+        "Lateral ventricles"
+      ],
+      "subdivisions": [
+        "Rostrum",
+        "Genu",
+        "Body",
+        "Isthmus",
+        "Splenium"
+      ],
+      "deeper": [],
+      "clinical": "Callosal abnormalities occur in developmental disorders, demyelination, trauma and disconnection syndromes; effects depend strongly on the affected callosal sector and associated brain injury.",
+      "papers": [
+        "white_networks",
+        "callosum"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "ventricular system": {
+      "title": "Ventricular system",
+      "summary": "A connected system of cerebrospinal-fluid-filled cavities that provides internal landmarks and participates in CSF production, circulation and neurofluid homeostasis.",
+      "where": "Paired lateral ventricles in the cerebral hemispheres connect to the midline third ventricle; the cerebral aqueduct leads to the fourth ventricle between brainstem and cerebellum.",
+      "roles": [
+        "Contains cerebrospinal fluid and forms part of the brain’s neurofluid system.",
+        "Provides pathways linking choroid-plexus-containing ventricular compartments.",
+        "Serves as a key internal landmark in neuroanatomy and neuroimaging."
+      ],
+      "connections": [
+        "Lateral ventricles",
+        "Third ventricle",
+        "Cerebral aqueduct",
+        "Fourth ventricle",
+        "Choroid plexus"
+      ],
+      "subdivisions": [
+        "Lateral ventricles",
+        "Third ventricle",
+        "Cerebral aqueduct",
+        "Fourth ventricle"
+      ],
+      "deeper": [],
+      "clinical": "Ventricular enlargement or obstruction can occur in hydrocephalus and other disorders, but ventricular size alone is nonspecific and must be interpreted in clinical and imaging context.",
+      "papers": [
+        "choroid",
+        "csf"
+      ],
+      "further": [],
+      "sliceHint": "On a conventional T1-weighted MRI, cerebrospinal fluid is generally dark; fluid spaces are often conspicuous, although small channels may be hard to resolve.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "brainstem": {
+      "title": "Brainstem",
+      "summary": "The compact neuraxis segment connecting diencephalon, cerebellum and spinal cord, containing dense ascending and descending tracts, cranial-nerve nuclei and modulatory systems.",
+      "where": "Inferior to the diencephalon, anterior to the cerebellum and continuous caudally with the spinal cord.",
+      "roles": [
+        "Carries major ascending sensory and descending motor pathways.",
+        "Contains nuclei and circuits involved in cranial-nerve function, autonomic control and vital homeostasis.",
+        "Supports arousal, consciousness and widespread neuromodulatory control."
+      ],
+      "connections": [
+        "Diencephalon",
+        "Cerebellum",
+        "Spinal cord",
+        "Cranial nerves"
+      ],
+      "subdivisions": [
+        "Midbrain",
+        "Pons",
+        "Medulla oblongata"
+      ],
+      "deeper": [],
+      "clinical": "Small brainstem lesions can cause major deficits because many nuclei and long tracts are tightly packed; findings vary by level and can involve cranial nerves, long tracts, autonomic function or consciousness.",
+      "papers": [
+        "basal",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "cerebellum": {
+      "title": "Cerebellum",
+      "summary": "A highly folded hindbrain structure with organized sensorimotor, cognitive and affective topography, linked to the cerebrum through polysynaptic loops via the brainstem.",
+      "where": "Posterior cranial fossa, dorsal to the pons and medulla and separated from them by the fourth ventricle.",
+      "roles": [
+        "Coordinates movement, timing, balance and eye movements.",
+        "Supports error-based adaptation and motor learning.",
+        "Participates in distributed cognitive and affective networks through cerebro-cerebellar circuits."
+      ],
+      "connections": [
+        "Brainstem",
+        "Cerebral cortex",
+        "Vestibular system",
+        "Spinal pathways"
+      ],
+      "subdivisions": [
+        "Vermis and hemispheres",
+        "Anterior lobe",
+        "Posterior lobe",
+        "Flocculonodular lobe",
+        "Cerebellar cortex and white matter"
+      ],
+      "deeper": [],
+      "clinical": "Cerebellar lesions can produce ataxia, dysmetria, dysarthria and oculomotor abnormalities; posterior cerebellar injury can also affect cognitive and affective function.",
+      "papers": [
+        "cerebellum_cognition",
+        "cerebellum"
+      ],
+      "further": [
+        {
+          "title": "Current concepts of cross-sectional and functional anatomy of the cerebellum: a pictorial review and atlas",
+          "citation": "Lehman et al. · British Journal of Radiology · 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31899660/",
+          "note": "Imaging-oriented atlas and review of cerebellar cross-sectional and functional anatomy."
+        }
+      ],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "cerebral cortex": {
+      "title": "Cerebral cortex",
+      "where": "The folded grey-matter sheet covering the cerebral hemispheres.",
+      "summary": "Cortical areas transform sensory information, organize movement and support language, memory and cognition.",
+      "connections": [
+        "Thalamus",
+        "Association cortex",
+        "Striatum",
+        "Brainstem"
+      ],
+      "deeper": [
+        "Most neocortex has six layers; hippocampal allocortex has a different laminar organization.",
+        "Local circuits interact with long-range association, commissural and projection fibres. Anatomical folds provide landmarks, but do not define every functional boundary."
+      ],
+      "roles": [
+        "Cortical areas transform sensory information, organize movement and support language, memory and cognition."
+      ],
+      "papers": [
+        "cortex_function",
+        "cortex_network",
+        "folding"
+      ],
+      "further": [],
+      "clinical": "Cortical lesions can affect language, sensation or motor planning depending on their location; these functions arise from distributed networks.",
+      "sliceHint": "Locate the cortical fold in sagittal, coronal and axial views; sulcal CSF is generally dark on T1 images, but individual folding patterns vary.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "cerebral white matter": {
+      "title": "Cerebral white matter",
+      "where": "Deep to cortical grey matter, around the ventricular system.",
+      "summary": "Myelinated axons beneath the cortex carry long-range signals through association fibres within one hemisphere, commissural fibres between hemispheres, and projection fibres between cortex and other nervous-system regions.",
+      "connections": [
+        "Association fibres within a hemisphere",
+        "Commissural fibres between hemispheres",
+        "Projection fibres to subcortical targets"
+      ],
+      "deeper": [
+        "Association fibres include short U-fibres and long fasciculi. Commissural fibres include the corpus callosum and anterior commissure.",
+        "Projection fibres converge through the corona radiata and internal capsule. White matter also contains glia and blood vessels; it is not an inert cable layer."
+      ],
+      "roles": [
+        "Fast communication between distributed cortical areas and between cortex and subcortical centres",
+        "Supports coordinated motor, sensory and cognitive networks"
+      ],
+      "papers": [
+        "white_tracts",
+        "white_networks",
+        "callosum"
+      ],
+      "further": [],
+      "clinical": "Multiple sclerosis can damage myelin and produce white-matter lesions visible on MRI; vascular and other disorders can also affect white matter.",
+      "sliceHint": "In conventional T1-weighted images, cerebral white matter is generally brighter than overlying cortical grey matter.",
+      "analogy": "The cabling of a city: cortex contains specialised processing areas, while white-matter pathways allow them to communicate."
+    },
+    "anterior commissure": {
+      "title": "Anterior commissure",
+      "where": "A small midline commissure anterior to the columns of the fornix.",
+      "summary": "This interhemispheric pathway connects portions of temporal and olfactory-related regions.",
+      "connections": [
+        "Temporal cortex",
+        "Amygdalar regions",
+        "Olfactory-related regions"
+      ],
+      "deeper": [
+        "It is much smaller than the corpus callosum and follows a distinct route through the basal forebrain.",
+        "Its anterior and posterior components distribute to different territories; connections vary across species and individuals."
+      ],
+      "roles": [
+        "This interhemispheric pathway connects portions of temporal and olfactory-related regions."
+      ],
+      "papers": [
+        "white_networks",
+        "commissure"
+      ],
+      "further": [],
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "claustrum": {
+      "title": "Claustrum",
+      "where": "A thin grey-matter sheet between the external and extreme capsules, lateral to the putamen.",
+      "summary": "The claustrum has extensive cortical connections; its precise contribution to cognition remains debated.",
+      "connections": [
+        "Insular cortex",
+        "Frontal and association cortices",
+        "Widespread reciprocal cortical projections"
+      ],
+      "deeper": [
+        "Its thin, irregular shape makes separation from adjacent insula and putamen difficult in imaging.",
+        "Attention, salience and cortical coordination are studied functions. A unique role as a consciousness centre has not been established."
+      ],
+      "roles": [
+        "The claustrum has extensive cortical connections; its precise contribution to cognition remains debated."
+      ],
+      "papers": [
+        "claustrum"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "hypothalamus": {
+      "title": "Hypothalamus",
+      "where": "Below the thalamus, bordering the inferior third ventricle.",
+      "summary": "Hypothalamic nuclei coordinate endocrine, autonomic and behavioural responses that maintain internal stability.",
+      "connections": [
+        "Pituitary gland",
+        "Brainstem autonomic centres",
+        "Limbic structures",
+        "Retina via circadian pathways"
+      ],
+      "deeper": [
+        "Preoptic, anterior, tuberal and mammillary regions contain multiple nuclei with distinct cell types.",
+        "Neuroendocrine outputs influence pituitary function, while other projections regulate temperature, thirst, feeding and sleep–wake rhythms.",
+        "Model source: Neudorfer 2020 MRI atlas labels at 0.25 mm. Left and right labels are independent. This is template anatomy with provisional alignment, not a segmentation of the displayed subject."
+      ],
+      "roles": [
+        "Hypothalamic nuclei coordinate endocrine, autonomic and behavioural responses that maintain internal stability."
+      ],
+      "papers": [
+        "hypomap",
+        "hypo_circadian",
+        "hypothalamus",
+        "neudorfer2020"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A specialised node in a network coordinating physiology and behaviour."
+    },
+    "mammillary bodies": {
+      "title": "Mammillary bodies",
+      "where": "Paired rounded nuclei on the inferior hypothalamus.",
+      "summary": "The mammillary bodies participate in extended hippocampal networks supporting memory and spatial orientation.",
+      "connections": [
+        "Subiculum through the fornix",
+        "Anterior thalamus through mammillothalamic tract",
+        "Tegmental nuclei"
+      ],
+      "deeper": [
+        "Medial and lateral mammillary nuclei have different connectivity and physiological properties.",
+        "The memory network is recurrent and parallel; the classic serial Papez circuit is a useful starting diagram, not a complete account."
+      ],
+      "roles": [
+        "The mammillary bodies participate in extended hippocampal networks supporting memory and spatial orientation."
+      ],
+      "papers": [
+        "thalamus_circuit",
+        "fornix"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "pineal gland": {
+      "title": "Pineal gland",
+      "where": "Midline epithalamic structure posterior to the third ventricle and above the midbrain.",
+      "summary": "The pineal gland produces melatonin, a hormonal signal associated with biological night.",
+      "connections": [
+        "Suprachiasmatic timing system through a multisynaptic autonomic pathway",
+        "Sympathetic input from superior cervical ganglia"
+      ],
+      "deeper": [
+        "Pinealocytes synthesize melatonin from serotonin through regulated enzymatic steps.",
+        "Light information reaches the circadian system through the retina; sympathetic signalling controls the nocturnal melatonin rhythm rather than a direct optic connection to the gland."
+      ],
+      "roles": [
+        "The pineal gland produces melatonin, a hormonal signal associated with biological night."
+      ],
+      "papers": [
+        "scn",
+        "pineal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "optic tract": {
+      "title": "Optic tract",
+      "where": "From the optic chiasm around the lateral diencephalon toward visual relay structures.",
+      "summary": "Each optic tract carries retinal signals representing the opposite visual hemifield from both eyes.",
+      "connections": [
+        "Retinal ganglion cells",
+        "Lateral geniculate nucleus",
+        "Superior colliculus",
+        "Pretectal region"
+      ],
+      "deeper": [
+        "Nasal retinal axons cross in the chiasm whereas temporal retinal axons largely remain ipsilateral.",
+        "The main conscious-vision pathway continues through the lateral geniculate nucleus and optic radiations to visual cortex; other branches support orienting and pupillary reflexes."
+      ],
+      "roles": [
+        "Each optic tract carries retinal signals representing the opposite visual hemifield from both eyes."
+      ],
+      "papers": [
+        "visual"
+      ],
+      "further": [],
+      "clinical": "Damage may lead to a contralateral homonymous visual-field defect.",
+      "sliceHint": "Correlate high-resolution coronal and sagittal MRI with anatomical landmarks; small tracts may be difficult to resolve in routine whole-brain scans.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "optic chiasm": {
+      "title": "Optic chiasm",
+      "where": "At the ventral diencephalic midline, above the pituitary region.",
+      "summary": "The chiasm partially crosses retinal axons so that post-chiasmal pathways organize information by visual hemifield.",
+      "connections": [
+        "Left and right optic nerves",
+        "Left and right optic tracts"
+      ],
+      "deeper": [
+        "Axons from the nasal retina cross; temporal retinal axons largely do not.",
+        "Its close relationship to the sellar region explains why local compression can preferentially affect crossing fibres and temporal visual fields."
+      ],
+      "roles": [
+        "The chiasm partially crosses retinal axons so that post-chiasmal pathways organize information by visual hemifield."
+      ],
+      "papers": [
+        "visual"
+      ],
+      "further": [],
+      "clinical": "Compression can cause characteristic visual-field deficits, notably bitemporal hemianopia.",
+      "sliceHint": "Correlate high-resolution coronal and sagittal MRI with anatomical landmarks; small tracts may be difficult to resolve in routine whole-brain scans.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "fornix": {
+      "title": "Fornix",
+      "where": "An arching white-matter bundle beneath the corpus callosum.",
+      "summary": "The fornix links the hippocampal formation with septal, basal forebrain and diencephalic memory systems.",
+      "connections": [
+        "Hippocampus and subiculum",
+        "Septal region",
+        "Mammillary bodies"
+      ],
+      "deeper": [
+        "Fimbria continue into paired crura, a body and descending columns.",
+        "Precommissural and postcommissural branches pass relative to the anterior commissure and reach different targets. It contains both outgoing and incoming hippocampal connections.",
+        "Model source: Neudorfer 2020 MRI atlas labels at 0.25 mm. Left and right labels are independent. This is template anatomy with provisional alignment, not a segmentation of the displayed subject."
+      ],
+      "roles": [
+        "The fornix links the hippocampal formation with septal, basal forebrain and diencephalic memory systems."
+      ],
+      "papers": [
+        "fornix",
+        "neudorfer2020"
+      ],
+      "further": [],
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "olfactory bulb and tract": {
+      "title": "Olfactory bulb and tract",
+      "where": "On the inferior frontal surface, superior to the cribriform plate.",
+      "summary": "Bulb circuits organize receptor input before output neurons send odour information through the olfactory tract.",
+      "connections": [
+        "Olfactory sensory neurons",
+        "Piriform cortex",
+        "Olfactory-related amygdala",
+        "Cortical feedback"
+      ],
+      "deeper": [
+        "Glomeruli receive sensory axons; mitral and tufted cells provide major bulb outputs.",
+        "Local inhibitory circuits and feedback shape the timing and pattern of responses. Olfactory processing is recurrent, rather than a simple one-way relay."
+      ],
+      "roles": [
+        "Bulb circuits organize receptor input before output neurons send odour information through the olfactory tract."
+      ],
+      "papers": [
+        "olfactory_human",
+        "olfactory"
+      ],
+      "further": [],
+      "clinical": "Olfaction can be affected by upper respiratory disease, traumatic injury and neurodegenerative conditions; MRI findings require clinical context.",
+      "sliceHint": "Correlate high-resolution coronal and sagittal MRI with anatomical landmarks; small tracts may be difficult to resolve in routine whole-brain scans.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "substantia nigra pars compacta": {
+      "title": "Substantia nigra pars compacta",
+      "where": "Dorsal component of the substantia nigra in the ventral midbrain.",
+      "summary": "Dopamine neurons here strongly modulate dorsal-striatal circuits involved in movement and learning.",
+      "connections": [
+        "Caudate and putamen",
+        "Striatal feedback",
+        "Brainstem and other modulatory inputs"
+      ],
+      "deeper": [
+        "Dopamine neuron populations differ in molecular identity, projections and vulnerability.",
+        "Nigrostriatal dopamine loss is central to Parkinson disease, but the entire dopamine system cannot be reduced to one motor or reward signal."
+      ],
+      "roles": [
+        "Dopamine neurons here strongly modulate dorsal-striatal circuits involved in movement and learning."
+      ],
+      "papers": [
+        "dopamine"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "substantia nigra pars reticulata": {
+      "title": "Substantia nigra pars reticulata",
+      "where": "Ventral midbrain, adjacent to the pars compacta and cerebral peduncle.",
+      "summary": "A predominantly GABAergic output region of the basal ganglia.",
+      "connections": [
+        "Striatum",
+        "Subthalamic nucleus",
+        "Thalamus",
+        "Superior colliculus and brainstem"
+      ],
+      "deeper": [
+        "Inhibitory output regulates target circuits rather than directly commanding a muscle.",
+        "Direct, indirect and hyperdirect pathways shape the timing of that output; action control is more complex than a simple go/stop switch."
+      ],
+      "roles": [
+        "A predominantly GABAergic output region of the basal ganglia."
+      ],
+      "papers": [
+        "basal_circuit",
+        "basal"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "ventral tegmental area": {
+      "title": "Ventral tegmental area",
+      "where": "Medial ventral midbrain, near the substantia nigra.",
+      "summary": "A heterogeneous region whose dopamine and non-dopamine neurons contribute to motivation, learning and behavioural regulation.",
+      "connections": [
+        "Nucleus accumbens",
+        "Prefrontal cortex",
+        "Amygdala",
+        "Hippocampal circuits"
+      ],
+      "deeper": [
+        "The VTA includes dopamine, GABA and glutamate populations with different projection patterns.",
+        "Projection target and cell identity matter: neither all VTA cells nor all dopamine cells carry the same reward-related signal."
+      ],
+      "roles": [
+        "A heterogeneous region whose dopamine and non-dopamine neurons contribute to motivation, learning and behavioural regulation."
+      ],
+      "papers": [
+        "dopamine"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "parabrachial pigmented nucleus": {
+      "title": "Parabrachial pigmented nucleus",
+      "where": "A lateral subdivision of the ventral tegmental area in the midbrain.",
+      "summary": "This VTA territory contains dopamine neurons within a broader, heterogeneous midbrain system.",
+      "connections": [
+        "VTA-related forebrain projection systems",
+        "Ventral striatal and cortical networks"
+      ],
+      "deeper": [
+        "It is not the pontine parabrachial nucleus; the similar names refer to different anatomical regions.",
+        "A regional boundary does not identify a single molecular cell type or a unique behavioural function. Dopamine subtype evidence must be interpreted at cellular and projection levels."
+      ],
+      "roles": [
+        "This VTA territory contains dopamine neurons within a broader, heterogeneous midbrain system."
+      ],
+      "papers": [
+        "dopamine"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "midbrain": {
+      "title": "Midbrain",
+      "where": "Between the diencephalon and pons.",
+      "summary": "The midbrain combines sensory-orienting circuits, motor pathways and neuromodulatory systems.",
+      "connections": [
+        "Thalamus",
+        "Cerebellum",
+        "Basal ganglia",
+        "Pons and spinal pathways"
+      ],
+      "deeper": [
+        "The tectum is dorsal to the cerebral aqueduct; tegmental structures lie ventral to it.",
+        "The substantia nigra separates much of the tegmentum from the ventral crus cerebri. Cranial nerve III and IV nuclei are at midbrain levels."
+      ],
+      "roles": [
+        "The midbrain combines sensory-orienting circuits, motor pathways and neuromodulatory systems."
+      ],
+      "papers": [
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "midbrain tegmentum": {
+      "title": "Midbrain tegmentum",
+      "where": "Central midbrain, ventral to the cerebral aqueduct and dorsal to the substantia nigra.",
+      "summary": "A densely organized territory containing nuclei and ascending and descending pathways.",
+      "connections": [
+        "Red nucleus",
+        "Oculomotor-related circuits",
+        "Reticular formation",
+        "Ascending sensory pathways"
+      ],
+      "deeper": [
+        "Tegmentum is an anatomical territory, not a single nucleus with one function.",
+        "Neighbouring nuclei, decussations and long tracts must be distinguished when interpreting a small lesion or an imaging signal."
+      ],
+      "roles": [
+        "A densely organized territory containing nuclei and ascending and descending pathways."
+      ],
+      "papers": [
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "superior colliculus": {
+      "title": "Superior colliculus",
+      "where": "Paired dorsal midbrain elevations, above the inferior colliculi.",
+      "summary": "Collicular circuits transform sensory information into orienting actions.",
+      "connections": [
+        "Retina and visual cortex",
+        "Multisensory inputs",
+        "Brainstem gaze and motor networks"
+      ],
+      "deeper": [
+        "Superficial layers are strongly visual; deeper layers combine sensory and motor-related signals.",
+        "Many cell-type mechanisms come from animal experiments. Human imaging supports sensory and predictive responses but does not resolve all cellular circuits."
+      ],
+      "roles": [
+        "Collicular circuits transform sensory information into orienting actions."
+      ],
+      "papers": [
+        "superior_colliculus",
+        "colliculus"
+      ],
+      "further": [],
+      "clinical": "Midbrain visual orienting pathways can be affected by brainstem disorders; this label cannot localize a symptom by itself.",
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "inferior colliculus": {
+      "title": "Inferior colliculus",
+      "where": "Paired dorsal midbrain elevations below the superior colliculi.",
+      "summary": "A major auditory midbrain hub integrating ascending sound information.",
+      "connections": [
+        "Lateral lemniscus",
+        "Contralateral inferior colliculus",
+        "Medial geniculate nucleus",
+        "Auditory cortical feedback"
+      ],
+      "deeper": [
+        "Central, dorsal and external territories differ in connectivity. The central nucleus has a prominent frequency organization.",
+        "Converging inputs contribute to processing sound timing and spatial cues before information reaches auditory thalamus."
+      ],
+      "roles": [
+        "A major auditory midbrain hub integrating ascending sound information."
+      ],
+      "papers": [
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "cerebral peduncle": {
+      "title": "Cerebral peduncle",
+      "where": "Ventral midbrain; the crus cerebri forms its prominent fibre-bearing base.",
+      "summary": "Descending cortical fibres travel through this region toward brainstem and spinal targets.",
+      "connections": [
+        "Motor and association cortices",
+        "Pontine nuclei",
+        "Cranial motor systems",
+        "Spinal cord"
+      ],
+      "deeper": [
+        "Corticospinal, corticobulbar and corticopontine fibres share this compact route.",
+        "Peduncle is used with different anatomical scopes; the visible ventral fibre bundle is more precisely the crus cerebri or basis pedunculi."
+      ],
+      "roles": [
+        "Descending cortical fibres travel through this region toward brainstem and spinal targets."
+      ],
+      "papers": [
+        "white_networks",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "red nucleus": {
+      "title": "Red nucleus",
+      "where": "Rostral midbrain tegmentum.",
+      "summary": "This nucleus participates in cerebellar and motor-related circuits.",
+      "connections": [
+        "Cerebellar nuclei",
+        "Motor cortex",
+        "Inferior olive",
+        "Rubrospinal pathway"
+      ],
+      "deeper": [
+        "Magnocellular and parvocellular divisions have different projection patterns.",
+        "Rubrospinal contributions are species-dependent; the human red nucleus should not be interpreted as a dominant substitute for corticospinal motor control."
+      ],
+      "roles": [
+        "This nucleus participates in cerebellar and motor-related circuits."
+      ],
+      "papers": [
+        "olivocerebellar",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "superior cerebellar peduncle": {
+      "title": "Superior cerebellar peduncle",
+      "where": "From the cerebellum toward the upper pons and midbrain.",
+      "summary": "The principal route for many outputs from cerebellar nuclei.",
+      "connections": [
+        "Dentate and interposed nuclei",
+        "Red nucleus",
+        "Thalamus"
+      ],
+      "deeper": [
+        "Many efferent fibres cross in the caudal midbrain. The bundle also carries some afferent fibres.",
+        "Cerebellar influence on cortex proceeds through thalamic relays rather than a direct cerebellar-to-cortical axon bundle."
+      ],
+      "roles": [
+        "The principal route for many outputs from cerebellar nuclei."
+      ],
+      "papers": [
+        "olivocerebellar",
+        "cerebellum"
+      ],
+      "further": [],
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "pons": {
+      "title": "Pons",
+      "where": "Between midbrain and medulla, anterior to the cerebellum.",
+      "summary": "Pontine circuits relay cortical information toward the cerebellum and support cranial nerve and state-regulating functions.",
+      "connections": [
+        "Cerebral cortex",
+        "Cerebellum",
+        "Medulla",
+        "Cranial nerve systems"
+      ],
+      "deeper": [
+        "The basilar pons and dorsal tegmentum have different organization.",
+        "Longitudinal descending pathways intersect transverse pontocerebellar fibres in the ventral pons."
+      ],
+      "roles": [
+        "Pontine circuits relay cortical information toward the cerebellum and support cranial nerve and state-regulating functions."
+      ],
+      "papers": [
+        "basal",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "basilar pons": {
+      "title": "Basilar pons",
+      "where": "Ventral portion of the pons.",
+      "summary": "Pontine nuclei and crossing fibre systems form a major link from cerebrum to cerebellum.",
+      "connections": [
+        "Corticopontine fibres",
+        "Pontine nuclei",
+        "Contralateral cerebellum via middle peduncle"
+      ],
+      "deeper": [
+        "Cortical input reaches pontine nuclei; pontocerebellar fibres predominantly cross and enter the opposite middle peduncle.",
+        "Descending corticospinal and corticobulbar fibres pass among these nuclei and transverse fibres."
+      ],
+      "roles": [
+        "Pontine nuclei and crossing fibre systems form a major link from cerebrum to cerebellum."
+      ],
+      "papers": [
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "pontine tegmentum": {
+      "title": "Pontine tegmentum",
+      "where": "Dorsal pons, near the floor of the fourth ventricle.",
+      "summary": "A mixed region of cranial nerve nuclei, reticular circuits and long tracts.",
+      "connections": [
+        "Cranial nerve networks",
+        "Ascending sensory systems",
+        "Reticular formation",
+        "Cerebellar connections"
+      ],
+      "deeper": [
+        "Function depends on the particular nucleus or tract, not the tegmentum as a unit.",
+        "Its close packing explains why focal pontine lesions can affect eye movements, facial functions and long-tract pathways together."
+      ],
+      "roles": [
+        "A mixed region of cranial nerve nuclei, reticular circuits and long tracts."
+      ],
+      "papers": [
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "middle cerebellar peduncle": {
+      "title": "Middle cerebellar peduncle",
+      "where": "Broad paired bundles joining the lateral pons to cerebellum.",
+      "summary": "The main entry route for pontocerebellar input.",
+      "connections": [
+        "Pontine nuclei",
+        "Contralateral cerebellar cortex"
+      ],
+      "deeper": [
+        "Most fibres originate in pontine nuclei, cross the midline and enter the opposite cerebellum.",
+        "These inputs provide context for cerebellar processing; this peduncle is predominantly afferent, unlike the mainly efferent superior peduncle."
+      ],
+      "roles": [
+        "The main entry route for pontocerebellar input."
+      ],
+      "papers": [
+        "olivocerebellar",
+        "cerebellum"
+      ],
+      "further": [],
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "medulla oblongata": {
+      "title": "Medulla oblongata",
+      "where": "Caudal brainstem, continuous with the spinal cord.",
+      "summary": "The medulla combines sensory and motor pathways with autonomic and reflex circuits.",
+      "connections": [
+        "Spinal cord",
+        "Pons",
+        "Cerebellum",
+        "Visceral and cranial nerve pathways"
+      ],
+      "deeper": [
+        "The ventral surface includes pyramids and olives; dorsal organization changes between closed and open medulla.",
+        "Vital functions depend on distributed nuclei and networks, rather than a single generic medullary centre."
+      ],
+      "roles": [
+        "The medulla combines sensory and motor pathways with autonomic and reflex circuits."
+      ],
+      "papers": [
+        "hypo_circadian",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "medulla": {
+      "title": "Medulla",
+      "where": "Caudal brainstem below the pons.",
+      "summary": "This compartment contains major sensory, motor and autonomic pathways.",
+      "connections": [
+        "Spinal cord",
+        "Pons",
+        "Cerebellum"
+      ],
+      "deeper": [
+        "Ventral pyramids carry corticospinal fibres; lateral olives overlie inferior olivary nuclei.",
+        "Dorsal medulla contributes to the floor of the fourth ventricle and contains multiple cranial nerve and sensory nuclei."
+      ],
+      "roles": [
+        "This compartment contains major sensory, motor and autonomic pathways."
+      ],
+      "papers": [
+        "hypo_circadian",
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "inferior cerebellar peduncle": {
+      "title": "Inferior cerebellar peduncle",
+      "where": "Connects the cerebellum with medulla and spinal/vestibular pathways.",
+      "summary": "A mixed bundle carrying prominent sensory and olivary inputs, with additional vestibular connections.",
+      "connections": [
+        "Inferior olive",
+        "Spinal pathways",
+        "Vestibular nuclei",
+        "Cerebellum"
+      ],
+      "deeper": [
+        "Restiform and juxtarestiform components carry different sets of connections.",
+        "It is predominantly an input route, but should not be described as exclusively afferent."
+      ],
+      "roles": [
+        "A mixed bundle carrying prominent sensory and olivary inputs, with additional vestibular connections."
+      ],
+      "papers": [
+        "olivocerebellar",
+        "cerebellum"
+      ],
+      "further": [],
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "medullary pyramid": {
+      "title": "Medullary pyramid",
+      "where": "Longitudinal elevation on either side of the ventral medullary midline.",
+      "summary": "Corticospinal axons run through the pyramids toward the spinal cord.",
+      "connections": [
+        "Motor-related cerebral cortex",
+        "Spinal interneurons and motor circuits"
+      ],
+      "deeper": [
+        "Most corticospinal fibres cross at the caudal pyramidal decussation.",
+        "Motor signs depend on lesion position relative to the crossing; the surface elevation does not display individual fibre destinations."
+      ],
+      "roles": [
+        "Corticospinal axons run through the pyramids toward the spinal cord."
+      ],
+      "papers": [
+        "brainstem"
+      ],
+      "further": [],
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "clinical": "This anatomical region may participate in disorders of its wider neural circuit; its atlas shape alone does not establish a diagnosis.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "inferior olive": {
+      "title": "Inferior olive",
+      "where": "Inferior olivary complex in the rostral medulla, deep to the olivary surface prominence.",
+      "summary": "Olivary neurons provide climbing-fibre input to the cerebellum.",
+      "connections": [
+        "Contralateral cerebellar cortex",
+        "Cerebellar nuclear feedback",
+        "Brainstem and spinal inputs"
+      ],
+      "deeper": [
+        "Principal and accessory olivary nuclei project to organized cerebellar zones.",
+        "Climbing fibres powerfully influence Purkinje cells and participate in teaching-related signals; their role is richer than one universal error code."
+      ],
+      "roles": [
+        "Olivary neurons provide climbing-fibre input to the cerebellum."
+      ],
+      "papers": [
+        "olivocerebellar",
+        "cerebellum"
+      ],
+      "further": [],
+      "clinical": "Inferior-olive pathways participate in motor coordination; some degenerative processes produce hypertrophic olivary degeneration on MRI.",
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "cerebellar deep nuclei": {
+      "title": "Cerebellar deep nuclei",
+      "where": "Embedded in cerebellar white matter.",
+      "summary": "Deep nuclei integrate cerebellar cortical inhibition with other inputs and provide major cerebellar outputs.",
+      "connections": [
+        "Purkinje cells",
+        "Mossy- and climbing-fibre collaterals",
+        "Thalamus",
+        "Brainstem"
+      ],
+      "deeper": [
+        "The dentate, interposed (emboliform and globose) and fastigial nuclei have different circuit affiliations.",
+        "Output combines ongoing input and Purkinje-cell regulation; cortical and nuclear plasticity can both contribute to learning."
+      ],
+      "roles": [
+        "Deep nuclei integrate cerebellar cortical inhibition with other inputs and provide major cerebellar outputs."
+      ],
+      "papers": [
+        "olivocerebellar",
+        "cerebellum"
+      ],
+      "further": [],
+      "clinical": "Deep nuclei are part of cerebellar output pathways; damage may disrupt timing and coordination.",
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "cerebellar white matter": {
+      "title": "Cerebellar white matter",
+      "where": "Beneath the cerebellar cortex, branching through the folia.",
+      "summary": "White matter links cerebellar cortex, deep nuclei and peduncles.",
+      "connections": [
+        "Cerebellar cortex",
+        "Deep nuclei",
+        "Superior, middle and inferior peduncles"
+      ],
+      "deeper": [
+        "The branching sagittal appearance is called the arbor vitae.",
+        "Afferent and efferent pathways share this compartment; a broad surface does not separate individual tracts or functional microzones."
+      ],
+      "roles": [
+        "White matter links cerebellar cortex, deep nuclei and peduncles."
+      ],
+      "papers": [
+        "cerebellum_cognition",
+        "cerebellum"
+      ],
+      "further": [],
+      "clinical": "White-matter pathways are relevant to cerebellar ataxia and demyelinating disease.",
+      "sliceHint": "Use orthogonal T1 views and nearby landmarks; a white-matter tract’s exact fibre boundaries cannot be established from structural MRI alone.",
+      "analogy": "A connection pathway rather than a self-contained processing centre."
+    },
+    "cerebral aqueduct": {
+      "title": "Cerebral aqueduct",
+      "where": "A narrow midbrain canal surrounded by periaqueductal grey.",
+      "summary": "Connects the third and fourth ventricles within the CSF pathway.",
+      "connections": [
+        "Third ventricle",
+        "Fourth ventricle"
+      ],
+      "deeper": [
+        "Unlike the larger ventricles, the aqueduct does not contain choroid plexus.",
+        "Its narrow lumen makes obstruction clinically important: blockage can enlarge upstream ventricular compartments."
+      ],
+      "roles": [
+        "Connects the third and fourth ventricles within the CSF pathway."
+      ],
+      "papers": [
+        "choroid",
+        "csf"
+      ],
+      "further": [],
+      "clinical": "Narrowing can obstruct CSF passage and contribute to hydrocephalus.",
+      "sliceHint": "On a conventional T1-weighted MRI, cerebrospinal fluid is generally dark; fluid spaces are often conspicuous, although small channels may be hard to resolve.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "lateral ventricle": {
+      "title": "Lateral ventricle",
+      "where": "Paired C-shaped cavities within the cerebral hemispheres.",
+      "summary": "These chambers contain CSF and portions of the choroid plexus.",
+      "connections": [
+        "Third ventricle through interventricular foramina",
+        "Choroid plexus"
+      ],
+      "deeper": [
+        "Each has a body, atrium and anterior, posterior and inferior horns.",
+        "Its walls relate to corpus callosum, caudate, thalamus and hippocampal structures at different levels; these relationships make it a useful internal landmark."
+      ],
+      "roles": [
+        "These chambers contain CSF and portions of the choroid plexus."
+      ],
+      "papers": [
+        "choroid",
+        "csf"
+      ],
+      "further": [],
+      "clinical": "Ventricular size can change with hydrocephalus or tissue loss, but must be interpreted with age and other findings.",
+      "sliceHint": "On a conventional T1-weighted MRI, cerebrospinal fluid is generally dark; fluid spaces are often conspicuous, although small channels may be hard to resolve.",
+      "analogy": "A connected fluid-filled chamber within the brain’s cerebrospinal-fluid circulation system."
+    },
+    "third ventricle": {
+      "title": "Third ventricle",
+      "where": "Narrow midline cavity between the diencephalic structures.",
+      "summary": "Receives CSF from the lateral ventricles and connects to the aqueduct.",
+      "connections": [
+        "Interventricular foramina",
+        "Cerebral aqueduct",
+        "Choroid plexus in the roof"
+      ],
+      "deeper": [
+        "Thalamic and hypothalamic surfaces form major parts of the lateral walls.",
+        "Recesses extend toward neighbouring midline structures; the cavity is a fluid space rather than a neural nucleus."
+      ],
+      "roles": [
+        "Receives CSF from the lateral ventricles and connects to the aqueduct."
+      ],
+      "papers": [
+        "choroid",
+        "csf"
+      ],
+      "further": [],
+      "clinical": "Ventricular enlargement or obstruction is interpreted with the whole CSF system, not one ventricular compartment.",
+      "sliceHint": "On a conventional T1-weighted MRI, cerebrospinal fluid is generally dark; fluid spaces are often conspicuous, although small channels may be hard to resolve.",
+      "analogy": "A connected fluid-filled chamber within the brain’s cerebrospinal-fluid circulation system."
+    },
+    "fourth ventricle": {
+      "title": "Fourth ventricle",
+      "where": "Between the dorsal pons/upper medulla and cerebellum.",
+      "summary": "This hindbrain CSF chamber connects the aqueduct with routes into subarachnoid spaces.",
+      "connections": [
+        "Cerebral aqueduct",
+        "Median and lateral apertures",
+        "Central canal"
+      ],
+      "deeper": [
+        "The rhomboid floor is formed by the dorsal brainstem.",
+        "Median and lateral outlets provide pathways to subarachnoid CSF spaces; its roof contains choroid plexus."
+      ],
+      "roles": [
+        "This hindbrain CSF chamber connects the aqueduct with routes into subarachnoid spaces."
+      ],
+      "papers": [
+        "choroid",
+        "csf"
+      ],
+      "further": [],
+      "clinical": "Posterior-fossa lesions may affect CSF flow and brainstem-cerebellar structures.",
+      "sliceHint": "On a conventional T1-weighted MRI, cerebrospinal fluid is generally dark; fluid spaces are often conspicuous, although small channels may be hard to resolve.",
+      "analogy": "A connected fluid-filled chamber within the brain’s cerebrospinal-fluid circulation system."
+    },
+    "choroid plexus": {
+      "title": "Choroid plexus",
+      "where": "Vascular epithelial tissue within the lateral, third and fourth ventricles.",
+      "summary": "The choroid plexus is a major source of CSF and an active interface between blood and ventricular fluid.",
+      "connections": [
+        "Blood supply",
+        "Ventricular CSF",
+        "Signals influencing neural tissue"
+      ],
+      "deeper": [
+        "Epithelial tight junctions form the blood–CSF barrier, distinct from the endothelial blood–brain barrier.",
+        "Transport and secretion regulate CSF composition; developmental studies also reveal signalling roles beyond mechanical cushioning."
+      ],
+      "roles": [
+        "The choroid plexus is a major source of CSF and an active interface between blood and ventricular fluid."
+      ],
+      "papers": [
+        "choroid",
+        "choroid_barrier",
+        "csf"
+      ],
+      "further": [],
+      "clinical": "Altered CSF circulation or inflammation can involve the ventricular system; choroid-plexus appearance alone is not diagnostic.",
+      "sliceHint": "Use three orthogonal MRI views and neighboring landmarks. Structural MRI does not reliably delineate every fine nuclear boundary without a specialized atlas.",
+      "analogy": "One anatomical part of a wider network, not a one-to-one label for a single behaviour."
+    },
+    "diagonal band of broca": {
+      "summary": "Basal forebrain region containing cholinergic and other neurons that influence hippocampal and cortical activity.",
+      "where": "Basal forebrain near the medial septal and preoptic regions.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "basal_cholinergic",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Basal forebrain region containing cholinergic and other neurons that influence hippocampal and cortical activity."
+      ],
+      "clinical": "Basal forebrain circuits are relevant to memory research; this anatomical label alone is not a cognitive biomarker.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "mammillothalamic tract": {
+      "summary": "Axonal pathway linking the mammillary bodies to the anterior thalamic nuclei in a memory-related circuit.",
+      "where": "A short white-matter tract ascending from the mammillary bodies toward anterior thalamus.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "thalamus_circuit",
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Axonal pathway linking the mammillary bodies to the anterior thalamic nuclei in a memory-related circuit."
+      ],
+      "clinical": "Disruption of diencephalic memory circuits can contribute to amnesia.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "medial preoptic nucleus": {
+      "summary": "Preoptic hypothalamic circuits participate in thermoregulation, reproductive behavior and sleep–wake control.",
+      "where": "Anterior hypothalamic preoptic region near the optic chiasm and third ventricle.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "hypo_circadian",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Preoptic hypothalamic circuits participate in thermoregulation, reproductive behavior and sleep–wake control."
+      ],
+      "clinical": "Functions differ among small subregions and species; this mesh is not a clinical functional map.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "paraventricular nucleus": {
+      "summary": "Coordinates neuroendocrine and autonomic responses, including stress and fluid homeostasis.",
+      "where": "Along the wall of the third ventricle in the hypothalamus.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Coordinates neuroendocrine and autonomic responses, including stress and fluid homeostasis."
+      ],
+      "clinical": "Altered stress or hormonal regulation is multifactorial; structure volume alone is not diagnostic.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "dorsal periventricular hypothalamic nucleus": {
+      "summary": "Small periventricular neuronal population associated with hypothalamic integration of autonomic and endocrine signals.",
+      "where": "Dorsal margin of the third ventricular hypothalamic wall.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Small periventricular neuronal population associated with hypothalamic integration of autonomic and endocrine signals."
+      ],
+      "clinical": "Its fine human functional boundaries remain incompletely characterized.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "lateral hypothalamus": {
+      "summary": "Integrates arousal, food seeking and motivated behavior, including orexin-linked wakefulness.",
+      "where": "Lateral to the medial hypothalamic nuclei, toward internal capsule and subthalamic region.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "lateral_orexin",
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Integrates arousal, food seeking and motivated behavior, including orexin-linked wakefulness."
+      ],
+      "clinical": "Orexin loss is linked to narcolepsy type 1; this is not determined from atlas shape.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "ventromedial hypothalamus": {
+      "summary": "Integrates metabolic, defensive and reproductive behavior through specialized neuronal circuits.",
+      "where": "Ventromedial hypothalamus near the floor of the third ventricle.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "hypo_feeding",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Integrates metabolic, defensive and reproductive behavior through specialized neuronal circuits."
+      ],
+      "clinical": "Experimental associations do not imply a single function for the entire nucleus.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "arcuate hypothalamic nucleus": {
+      "summary": "Monitors circulating metabolic signals and coordinates appetite through neuronal populations including AgRP and POMC.",
+      "where": "Basal hypothalamus adjacent to the median eminence and third ventricle.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "arcuate",
+        "hypo_feeding",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Monitors circulating metabolic signals and coordinates appetite through neuronal populations including AgRP and POMC."
+      ],
+      "clinical": "Feeding and obesity research concerns circuit-level regulation; an atlas outline cannot diagnose metabolic disease.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "periventricular hypothalamic nucleus": {
+      "summary": "Participates in hypothalamic endocrine and local neurosecretory regulation.",
+      "where": "Narrow periventricular zone surrounding the third ventricle.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Participates in hypothalamic endocrine and local neurosecretory regulation."
+      ],
+      "clinical": "Nuclear boundaries and functional subtypes are difficult to distinguish with routine MRI.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "nucleus basalis of meynert": {
+      "summary": "Major source of cholinergic projections to the cerebral cortex, influencing attention and cognitive state.",
+      "where": "Substantia innominata of the basal forebrain, below the globus pallidus.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "basal_cholinergic",
+        "hippo_dementia",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Major source of cholinergic projections to the cerebral cortex, influencing attention and cognitive state."
+      ],
+      "clinical": "Cholinergic neuron loss is relevant to Alzheimer disease, but nucleus volume is not a standalone diagnosis.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "dorsomedial hypothalamic nucleus": {
+      "summary": "Participates in feeding, energy expenditure, stress and circadian-associated behavioral timing.",
+      "where": "Mediodorsal hypothalamus, near paraventricular and ventromedial regions.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "hypo_circadian",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Participates in feeding, energy expenditure, stress and circadian-associated behavioral timing."
+      ],
+      "clinical": "Hypothalamic circadian and metabolic functions are distributed across nuclei.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "zona incerta": {
+      "summary": "Subthalamic grey-matter region with diverse sensory, motor and arousal-related circuits.",
+      "where": "Below the thalamus and above the subthalamic nucleus.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "thalamus_circuit",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Subthalamic grey-matter region with diverse sensory, motor and arousal-related circuits."
+      ],
+      "clinical": "Investigated as a deep-brain stimulation region in some movement disorders; effects are network dependent.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "inferior thalamic peduncle": {
+      "summary": "White-matter pathway connecting orbitofrontal/basal forebrain regions with the thalamic network.",
+      "where": "Ventral thalamic connections extending toward the subthalamic and basal forebrain region.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "thalamus_circuit",
+        "white_networks",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "White-matter pathway connecting orbitofrontal/basal forebrain regions with the thalamic network."
+      ],
+      "clinical": "Tract identification varies with atlas and imaging method; this label is not diffusion tractography.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "supraoptic hypothalamic nucleus": {
+      "summary": "Contains magnocellular neurons that synthesize vasopressin and oxytocin and project toward the posterior pituitary.",
+      "where": "Anterior hypothalamus superior to the optic tract near the optic chiasm.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Contains magnocellular neurons that synthesize vasopressin and oxytocin and project toward the posterior pituitary."
+      ],
+      "clinical": "Dysfunction of vasopressin release can affect water balance; imaging alone does not establish it.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "suprachiasmatic hypothalamic nucleus": {
+      "summary": "Primary circadian pacemaker synchronizing daily rhythms to environmental light.",
+      "where": "Immediately above the optic chiasm on either side of the third ventricle.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "scn",
+        "hypo_circadian",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Primary circadian pacemaker synchronizing daily rhythms to environmental light."
+      ],
+      "clinical": "Circadian misalignment can affect sleep and metabolism; this minute nucleus is not routinely resolved clinically.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "tuberomammillary hypothalamic nucleus": {
+      "summary": "Histaminergic wake-promoting neurons contribute to maintaining arousal.",
+      "where": "Posterior hypothalamus near the mammillary region.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypo_circadian",
+        "hypomap",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Histaminergic wake-promoting neurons contribute to maintaining arousal."
+      ],
+      "clinical": "Sedating first-generation antihistamines act on histamine signaling, not this atlas boundary.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "posterior hypothalamic nucleus": {
+      "summary": "Posterior hypothalamic circuitry contributes to arousal, autonomic regulation and thermoregulation.",
+      "where": "Posterior hypothalamic region above the mammillary bodies.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "hypo_circadian",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Posterior hypothalamic circuitry contributes to arousal, autonomic regulation and thermoregulation."
+      ],
+      "clinical": "Clinical interpretation requires circuit and physiological data rather than a single structural label.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "anterior hypothalamic area": {
+      "summary": "Anterior hypothalamic circuits participate in temperature, autonomic and behavioral regulation.",
+      "where": "Anterior hypothalamus bordering the preoptic area and third ventricle.",
+      "subdivisions": [
+        "Separate left and right atlas labels; neither side is produced by mirroring."
+      ],
+      "deeper": [
+        "The 3D boundary is extracted from the 0.25 mm atlas label volume. It is a population-template boundary, not an individual-subject measurement.",
+        "Nearby structures provide spatial context. Turn them off in Scene & opacity to inspect the selected surface alone."
+      ],
+      "papers": [
+        "hypomap",
+        "hypo_circadian",
+        "neudorfer2020"
+      ],
+      "roles": [
+        "Anterior hypothalamic circuits participate in temperature, autonomic and behavioral regulation."
+      ],
+      "clinical": "The regional label comprises heterogeneous circuits and cannot be used as a single-purpose diagnostic marker.",
+      "connections": [],
+      "sliceHint": "A small deep-brain label; reliable identification generally requires dedicated high-resolution atlas overlays rather than routine structural MRI alone.",
+      "analogy": "A specialized node within an interconnected hypothalamic or basal-forebrain network, not an isolated on/off switch."
+    },
+    "frontal lobe": {
+      "title": "Frontal Lobe",
+      "summary": "Anterior cerebral lobe involved in voluntary action, executive control and aspects of language.",
+      "where": "Anterior to the central sulcus and superior to the lateral fissure.",
+      "roles": [
+        "Planning, goal-directed behaviour, movement selection and aspects of speech."
+      ],
+      "clinical": "Frontal lesions may affect movement, inhibition and executive functions.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "parietal lobe": {
+      "title": "Parietal Lobe",
+      "summary": "Posterior-superior cortex supporting sensory integration, spatial attention and body representation.",
+      "where": "Behind the central sulcus and above the lateral fissure.",
+      "roles": [
+        "Somatosensory integration, attention, spatial and body representation."
+      ],
+      "clinical": "Parietal lesions can impair spatial attention, body awareness or sensory integration.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "temporal lobe": {
+      "title": "Temporal Lobe",
+      "summary": "Lateral and inferior cortex important for hearing, memory, visual recognition and language comprehension.",
+      "where": "Below the lateral fissure, extending toward medial temporal structures.",
+      "roles": [
+        "Auditory processing, meaning, memory and recognition within distributed networks."
+      ],
+      "clinical": "Temporal lesions may affect memory, recognition or language comprehension.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "occipital lobe": {
+      "title": "Occipital Lobe",
+      "summary": "Posterior cerebral cortex heavily involved in visual processing.",
+      "where": "Posterior pole of the cerebrum, around calcarine cortex.",
+      "roles": [
+        "Early and higher-level visual processing."
+      ],
+      "clinical": "Occipital lesions can cause visual-field deficits.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "insula": {
+      "title": "Insula",
+      "summary": "Cortex folded deep inside the lateral fissure, integrating bodily and motivational signals.",
+      "where": "Deep to the frontal, parietal and temporal opercula.",
+      "roles": [
+        "Interoception, salience, taste and autonomic integration."
+      ],
+      "clinical": "Insular lesions can affect internal-state perception and complex sensory functions.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "precentral gyrus": {
+      "title": "Precentral Gyrus",
+      "summary": "Cortical ridge immediately anterior to the central sulcus, containing major portions of primary motor cortex.",
+      "where": "Frontal lobe just anterior to central sulcus.",
+      "roles": [
+        "Voluntary movement execution and motor representations."
+      ],
+      "clinical": "Injury can produce contralateral weakness.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "postcentral gyrus": {
+      "title": "Postcentral Gyrus",
+      "summary": "Cortical ridge immediately posterior to the central sulcus, containing primary somatosensory cortex.",
+      "where": "Parietal lobe just behind central sulcus.",
+      "roles": [
+        "Processing tactile and proprioceptive signals."
+      ],
+      "clinical": "Lesions can impair somatosensory discrimination.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "superior frontal gyrus": {
+      "title": "Superior Frontal Gyrus",
+      "summary": "Dorsomedial frontal region involved in motor and cognitive control networks.",
+      "where": "Along the superior frontal surface.",
+      "roles": [
+        "Higher-order action and cognitive control (region dependent)."
+      ],
+      "clinical": "Functional effects vary across its subdivisions.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "inferior frontal gyrus": {
+      "title": "Inferior Frontal Gyrus",
+      "summary": "Lateral frontal cortical region, including parts involved in language and inhibitory control.",
+      "where": "Below the inferior frontal sulcus.",
+      "roles": [
+        "Language-related and executive control processes."
+      ],
+      "clinical": "Left-sided injury can affect speech production in some individuals.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "middle frontal gyrus": {
+      "title": "Middle Frontal Gyrus",
+      "summary": "Lateral prefrontal cortical region important for working memory and executive regulation.",
+      "where": "Between superior and inferior frontal sulci.",
+      "roles": [
+        "Working memory and cognitive control within distributed networks."
+      ],
+      "clinical": "Prefrontal lesions may affect executive functions.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "superior temporal gyrus": {
+      "title": "Superior Temporal Gyrus",
+      "summary": "Superior temporal cortical region contributing to auditory and language networks.",
+      "where": "Along the superior margin of the temporal lobe, below the lateral fissure.",
+      "roles": [
+        "Auditory processing and speech perception."
+      ],
+      "clinical": "Left-sided lesions can disrupt aspects of language comprehension.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "cingulate gyrus": {
+      "title": "Cingulate Gyrus",
+      "summary": "Medial cortical belt participating in attention, affect and motivated action.",
+      "where": "Arching above the corpus callosum.",
+      "roles": [
+        "Attention, action selection, affective and autonomic regulation."
+      ],
+      "clinical": "Cingulate dysfunction is studied in psychiatric and neurologic disorders.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "fusiform gyrus": {
+      "title": "Fusiform Gyrus",
+      "summary": "Ventral temporal–occipital cortex involved in high-level visual identification.",
+      "where": "Ventral surface of occipital and temporal lobes.",
+      "roles": [
+        "Visual object and face-related representations."
+      ],
+      "clinical": "Ventral occipitotemporal injury can affect visual recognition.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "lingual gyrus": {
+      "title": "Lingual Gyrus",
+      "summary": "Ventral/medial occipital cortex adjacent to the calcarine sulcus.",
+      "where": "Below the calcarine sulcus.",
+      "roles": [
+        "Visual processing and scene/form representations."
+      ],
+      "clinical": "Occipital lesions can lead to visual-field deficits.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    },
+    "cuneus": {
+      "title": "Cuneus",
+      "summary": "Medial occipital cortical wedge above the calcarine sulcus.",
+      "where": "Between calcarine and parieto-occipital sulci.",
+      "roles": [
+        "Visual processing, including retinotopic representations."
+      ],
+      "clinical": "Damage may affect vision in corresponding visual fields.",
+      "connections": [],
+      "deeper": [],
+      "sliceHint": "Use the major cortical folds in orthogonal views to localize this region; MRI does not assign a unique function to an individual gyrus.",
+      "analogy": "One region in a wider cortical network, rather than a one-function centre.",
+      "papers": [
+        "cortex_function",
+        "cortex_network"
+      ]
+    }
+  },
+  "papers": {
+    "folding": {
+      "title": "Deconstructing cortical folding: genetic, cellular and mechanical determinants",
+      "citation": "Llinares-Benadero & Borrell · Nature Reviews Neuroscience · 2019",
+      "url": "https://www.nature.com/articles/s41583-018-0112-2",
+      "note": "Cortical folding emerges from interacting genetic, cellular and mechanical processes. This review explains why folds are meaningful anatomical landmarks while individual geometry varies. It provides developmental context, rather than a functional map of one particular sulcus.",
+      "scope": "Review · circuit context"
+    },
+    "thalamus": {
+      "title": "The impact of the human thalamus on brain-wide information processing",
+      "citation": "Nature Reviews Neuroscience · 2023",
+      "url": "https://www.nature.com/articles/s41583-023-00701-0",
+      "note": "Human imaging evidence places the thalamus within distributed cognitive networks. The perspective argues that thalamic contributions extend beyond passive sensory relay, emphasizing coordinated interactions with multiple cortical systems.",
+      "scope": "Perspective · human network evidence"
+    },
+    "basal": {
+      "title": "Networking brainstem and basal ganglia circuits for movement",
+      "citation": "Nature Reviews Neuroscience · 2022",
+      "url": "https://www.nature.com/articles/s41583-022-00581-w",
+      "note": "Movement depends on interactions between action-specific brainstem circuits and basal ganglia pathways. The review considers how actions can be enabled, suppressed or coordinated, providing a richer account than assigning each nucleus a single go or stop function.",
+      "scope": "Review · circuit context"
+    },
+    "dopamine": {
+      "title": "Development, wiring and function of dopamine neuron subtypes",
+      "citation": "Garritsen et al. · Nature Reviews Neuroscience · 2023",
+      "url": "https://www.nature.com/articles/s41583-022-00669-3",
+      "note": "Midbrain dopamine neurons differ in molecular identity, wiring and function. This review connects their development with circuit organization and selective disease vulnerability. Regional labels such as substantia nigra or VTA do not identify a single uniform neuronal population.",
+      "scope": "Review · circuit context"
+    },
+    "hippocampus": {
+      "title": "The cognitive map in humans: spatial navigation and beyond",
+      "citation": "Epstein et al. · Nature Neuroscience · 2017",
+      "url": "https://www.nature.com/articles/nn.4656",
+      "note": "The review brings together evidence for map-like representations in the human hippocampal–entorhinal system. Navigation also depends on landmarks and planning networks outside the hippocampus, illustrating how memory-guided behaviour emerges from interacting brain regions.",
+      "scope": "Review · human navigation and memory"
+    },
+    "amygdala": {
+      "title": "From circuits to behaviour in the amygdala",
+      "citation": "Janak & Tye · Nature · 2015",
+      "url": "https://www.nature.com/articles/nature14188",
+      "note": "Distinct amygdala circuits contribute to learning about threatening and rewarding events. The review emphasizes connections and cell populations rather than a single fear centre; much of the causal circuit evidence comes from animal experiments.",
+      "scope": "Review · animal circuit evidence"
+    },
+    "cerebellum": {
+      "title": "Cerebellar circuit computations for predictive motor control",
+      "citation": "Nguyen & Person · Nature Reviews Neuroscience · 2025",
+      "url": "https://www.nature.com/articles/s41583-025-00936-z",
+      "note": "The authors compare feedforward control and internal-model accounts of cerebellar learning. Granule-cell, Purkinje-cell and climbing-fibre organization can support anticipatory adjustment of movement, but the exact computational explanation remains under discussion.",
+      "scope": "Review · circuit context"
+    },
+    "csf": {
+      "title": "Development and functions of the choroid plexus–cerebrospinal fluid system",
+      "citation": "Lun, Monuki & Lehtinen · Nature Reviews Neuroscience · 2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4629451/",
+      "note": "The choroid plexus–CSF system does more than cushion the brain and remove waste. Developmental research identifies active signalling roles in neural stem-cell regulation and nervous-system health. This is biological context for the connected ventricular spaces.",
+      "scope": "Review · circuit context"
+    },
+    "hypothalamus": {
+      "title": "Ontogenetic rules for the molecular diversification of hypothalamic neurons",
+      "citation": "Nature Reviews Neuroscience · 2022",
+      "url": "https://www.nature.com/articles/s41583-022-00615-3",
+      "note": "Hypothalamic function depends on diverse neuronal populations distributed across partially overlapping nuclei. The review combines single-cell, genetic and endocrine research to explain how this diversity develops and supports adaptive bodily responses.",
+      "scope": "Review · developmental and animal evidence"
+    },
+    "olfactory": {
+      "title": "Common principles for odour coding across vertebrates and invertebrates",
+      "citation": "Nature Reviews Neuroscience · 2024",
+      "url": "https://www.nature.com/articles/s41583-024-00822-0",
+      "note": "Odour circuits must represent a large and irregular stimulus space. This review compares how parallel pathways, principal neurons and inhibitory interneurons transform odour signals across species, providing context for computations in the olfactory bulb.",
+      "scope": "Review · comparative olfactory circuits"
+    },
+    "pineal": {
+      "title": "Circadian Regulation of Pineal Gland Rhythmicity",
+      "citation": "Borjigin, Zhang & Calinescu · Molecular and Cellular Endocrinology · 2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202635/",
+      "note": "Pineal melatonin timing reflects both central circadian input and local biochemical regulation. The review examines sympathetic signalling, light at night and the control of synthesis, helping distinguish a timing signal from a simple sleep switch.",
+      "scope": "Review · mammalian circadian physiology"
+    },
+    "fornix": {
+      "title": "Dissecting the Fornix in Basic Memory Processes and Neuropsychiatric Disease: A Review",
+      "citation": "Frontiers in Neurology · 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7495920/",
+      "note": "The fornix supports communication within extended hippocampal systems. Animal and human evidence links it to several memory processes, while its precommissural and postcommissural branches connect different targets. Imaging measures should be interpreted in this network context.",
+      "scope": "Review · circuit context"
+    },
+    "callosum": {
+      "title": "Intrinsic organization of the corpus callosum",
+      "citation": "Frontiers in Physiology · 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11259024/",
+      "note": "Callosal organization includes topographically arranged axons, glial contributions and intracallosal neurons. The review highlights biological organization within the commissure, beyond the familiar description of a bridge between hemispheres.",
+      "scope": "Review · callosal organization"
+    },
+    "visual": {
+      "title": "Tractometry of Human Visual White Matter Pathways in Health and Disease",
+      "citation": "Magnetic Resonance in Medical Sciences · 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11234945/",
+      "note": "The review describes visual white-matter routes and the limits of diffusion imaging. Crossing fibres at the optic chiasm complicate tractography; post-chiasmal optic tracts carry information from the opposite visual hemifield toward thalamic and other visual targets.",
+      "scope": "Review · human visual pathways"
+    },
+    "brainstem": {
+      "title": "MRI-Visible Anatomy of the Brainstem",
+      "citation": "Shepherd & Hoch · Neuroimaging Clinics of North America · 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35843662/",
+      "note": "Different MRI contrasts reveal complementary aspects of brainstem anatomy, including tracts, nuclei and neuromelanin-related structures. The review connects anatomical organization with what clinical 3-T imaging can actually distinguish.",
+      "scope": "Review · human brainstem anatomy"
+    },
+    "claustrum": {
+      "title": "Human lesions and animal studies link the claustrum to perception, salience, sleep and pain",
+      "citation": "Brain · 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35348621/",
+      "note": "A systematic review finds several possible claustral contributions but no compelling support for a uniquely established consciousness function. Lesion extent and neighbouring structures make interpretation difficult; hypotheses should remain distinct from demonstrated mechanisms.",
+      "scope": "Systematic review · human and animal evidence"
+    },
+    "colliculus": {
+      "title": "Genetically defined neuron types underlying visuomotor transformation in the superior colliculus",
+      "citation": "Nature Reviews Neuroscience · 2024",
+      "url": "https://www.nature.com/articles/s41583-024-00856-4",
+      "note": "The review relates genetically defined neuron types to sensory-to-action transformations in the superior colliculus. Its layered architecture and varied connections support multiple orienting behaviours; much of the cell-specific evidence comes from animal models.",
+      "scope": "Review · animal cell-type evidence"
+    },
+    "commissure": {
+      "title": "The evolution, formation and connectivity of the anterior commissure",
+      "citation": "Fenlon et al. · Seminars in Cell & Developmental Biology · 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33958283/",
+      "scope": "Review · comparative anatomy and development",
+      "note": "This review compares anterior-commissure connections and developmental mechanisms across species. It discusses olfactory, amygdalar and temporal connections, and considers how commissural pathways can reorganize when other interhemispheric connections are absent or damaged."
+    },
+    "neudorfer2020": {
+      "title": "A high-resolution in vivo magnetic resonance imaging atlas of the human hypothalamic region",
+      "url": "https://doi.org/10.1038/s41597-020-00644-6",
+      "citation": "Neudorfer et al. · Scientific Data 7, 305 (2020)",
+      "scope": "3D geometry source",
+      "note": "The displayed fornix and hypothalamic regions are reconstructed from the MNI152b atlas labels. Display alignment to this brain remains approximate."
+    },
+    "white_networks": {
+      "title": "Structure–function coupling in macroscale human brain networks",
+      "citation": "Nature Reviews Neuroscience · 2024",
+      "url": "https://www.nature.com/articles/s41583-024-00846-6",
+      "note": "Review of the relationship between long-range structural connections and distributed brain activity.",
+      "scope": "Related network review"
+    },
+    "white_tracts": {
+      "title": "Anatomical white matter tracts span the cortical hierarchy to support cognitive diversity",
+      "citation": "Nature Human Behaviour · 2026",
+      "url": "https://www.nature.com/articles/s41562-026-02559-5",
+      "note": "Examines how the organization of white matter tracts relates to diverse cognitive functions.",
+      "scope": "Related human imaging research"
+    },
+    "hypomap": {
+      "title": "A comprehensive spatio-cellular map of the human hypothalamus",
+      "citation": "Nature · 2025",
+      "url": "https://www.nature.com/articles/s41586-024-08504-8",
+      "note": "Human hypothalamic spatial transcriptomics and single-nucleus RNA sequencing; cell-type mapping is not a direct validation of our 3D surfaces.",
+      "scope": "Related human cellular atlas"
+    },
+    "hypo_circadian": {
+      "title": "Hypothalamic regulation of sleep and circadian rhythms",
+      "citation": "Nature · 2005",
+      "url": "https://www.nature.com/articles/nature04284",
+      "note": "Review of sleep–wake circuits involving hypothalamic and brainstem regions.",
+      "scope": "Related circuit review"
+    },
+    "scn": {
+      "title": "Generation of circadian rhythms in the suprachiasmatic nucleus",
+      "citation": "Nature Reviews Neuroscience · 2018",
+      "url": "https://www.nature.com/articles/s41583-018-0026-z",
+      "note": "Review of the suprachiasmatic clock and mechanisms supporting circadian rhythms.",
+      "scope": "Structure-focused review"
+    },
+    "arcuate": {
+      "title": "Leptin-activated hypothalamic BNC2 neurons acutely suppress food intake",
+      "citation": "Nature · 2024",
+      "url": "https://www.nature.com/articles/s41586-024-08108-2",
+      "note": "Shows how an arcuate-nucleus neuronal population participates in appetite control.",
+      "scope": "Structure-focused research"
+    },
+    "hypo_feeding": {
+      "title": "Reciprocal activity of AgRP and POMC neurons governs coordinated control of feeding and metabolism",
+      "citation": "Nature Metabolism · 2024",
+      "url": "https://www.nature.com/articles/s42255-024-00987-z",
+      "note": "Investigates opposing arcuate-nucleus neuron populations in energy balance.",
+      "scope": "Structure-focused research"
+    },
+    "lateral_orexin": {
+      "title": "Astrocytic metabolic control of orexinergic activity in the lateral hypothalamus regulates sleep and wake architecture",
+      "citation": "Nature Communications · 2024",
+      "url": "https://www.nature.com/articles/s41467-024-50166-7",
+      "note": "Work on hypothalamic orexin circuitry and sleep–wake regulation in a model system.",
+      "scope": "Structure-focused research"
+    },
+    "basal_cholinergic": {
+      "title": "Basal forebrain cholinergic signalling: development, connectivity and roles in cognition",
+      "citation": "Nature Reviews Neuroscience · 2023",
+      "url": "https://www.nature.com/articles/s41583-023-00677-x",
+      "note": "Reviews basal forebrain cholinergic neurons, connectivity and cognition.",
+      "scope": "Related circuit review"
+    },
+    "olivocerebellar": {
+      "title": "Rapid motor skill adjustment is associated with population-level modulation of cerebellar error signals",
+      "citation": "Nature Neuroscience · 2026",
+      "url": "https://www.nature.com/articles/s41593-025-02126-7",
+      "note": "Investigates olivocerebellar error-related activity during motor learning.",
+      "scope": "Related circuit research"
+    },
+    "cerebellum_cognition": {
+      "title": "Social and emotional learning in the cerebellum",
+      "citation": "Nature Reviews Neuroscience · 2024",
+      "url": "https://www.nature.com/articles/s41583-024-00871-5",
+      "note": "Review of cerebellar contributions to social and emotional circuits.",
+      "scope": "Related circuit review"
+    },
+    "choroid": {
+      "title": "Development and functions of the choroid plexus–cerebrospinal fluid system",
+      "citation": "Nature Reviews Neuroscience · 2015",
+      "url": "https://www.nature.com/articles/nrn3921",
+      "note": "Reviews CSF secretion and choroid-plexus roles in brain development and function.",
+      "scope": "Structure-focused review"
+    },
+    "choroid_barrier": {
+      "title": "Base barrier cells provide compartmentalization of choroid plexus, brain and CSF",
+      "citation": "Nature Neuroscience · 2026",
+      "url": "https://www.nature.com/articles/s41593-025-02188-7",
+      "note": "Identifies a boundary cell population relevant to choroid plexus and CSF compartments.",
+      "scope": "Structure-focused research"
+    },
+    "superior_colliculus": {
+      "title": "Genetically defined neuron types underlying visuomotor transformation in the superior colliculus",
+      "citation": "Nature Reviews Neuroscience · 2024",
+      "url": "https://www.nature.com/articles/s41583-024-00856-4",
+      "note": "Reviews superior-colliculus neurons and circuits underlying visually guided actions.",
+      "scope": "Structure-focused review"
+    },
+    "basal_circuit": {
+      "title": "Updating the striatal–pallidal wiring diagram",
+      "citation": "Nature Neuroscience · 2024",
+      "url": "https://www.nature.com/articles/s41593-023-01518-x",
+      "note": "Updates the organization of striatal and pallidal subcircuits.",
+      "scope": "Related circuit review"
+    },
+    "globus_pallidus": {
+      "title": "Cell and circuit complexity of the external globus pallidus",
+      "citation": "Nature Neuroscience · 2023",
+      "url": "https://www.nature.com/articles/s41593-023-01368-7",
+      "note": "Describes heterogeneous neuronal populations and projections of the external globus pallidus.",
+      "scope": "Structure-focused review"
+    },
+    "thalamus_circuit": {
+      "title": "Thalamic subnetworks as units of function",
+      "citation": "Nature Neuroscience · 2022",
+      "url": "https://www.nature.com/articles/s41593-021-00996-1",
+      "note": "Discusses thalamic subnetworks in perception and cognition.",
+      "scope": "Related circuit review"
+    },
+    "cortex_function": {
+      "title": "The anatomical basis of functional localization in the cortex",
+      "citation": "Nature Reviews Neuroscience · 2002",
+      "url": "https://www.nature.com/articles/nrn893",
+      "note": "Anatomical basis and limitations of cortical functional localization.",
+      "scope": "Related cortical review"
+    },
+    "cortex_network": {
+      "title": "Rethinking the centrality of brain areas in understanding functional organization",
+      "citation": "Nature Neuroscience · 2026",
+      "url": "https://www.nature.com/articles/s41593-025-02166-z",
+      "note": "Highlights distributed networks and why complex functions cannot be mapped one-to-one to isolated structures.",
+      "scope": "Related cortical review"
+    },
+    "olfactory_human": {
+      "title": "Non-invasive recording from the human olfactory bulb",
+      "citation": "Nature Communications · 2020",
+      "url": "https://www.nature.com/articles/s41467-020-14520-9",
+      "note": "Demonstrates a method for studying olfactory-bulb activity non-invasively in humans.",
+      "scope": "Structure-focused human study"
+    },
+    "hippo_dementia": {
+      "title": "Disease-modifying pharmacological approaches to correcting basal forebrain cholinergic neuronal dysfunction and degeneration",
+      "citation": "Neuropsychopharmacology · 2021",
+      "url": "https://www.nature.com/articles/s41386-021-01135-x",
+      "note": "Discusses basal forebrain cholinergic neuron dysfunction in cognitive disease, including Alzheimer disease.",
+      "scope": "Related clinical review"
+    },
+    "cortical_folding": {
+      "title": "Growth and folding of the mammalian cerebral cortex: from molecules to malformations",
+      "citation": "Nature Reviews Neuroscience · 2014",
+      "url": "https://www.nature.com/articles/nrn3707",
+      "note": "Review of cortical folding mechanisms and related developmental disorders.",
+      "scope": "Related developmental review"
+    }
+  }
+}

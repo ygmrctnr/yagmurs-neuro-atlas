@@ -1,0 +1,1162 @@
+{
+  "coordinateSystem": "FreeSurfer tkregister RAS (mm); voxel (i,j,k) maps to (128-i,k-128,128-j)",
+  "hemispheres": [
+    {
+      "side": "lh",
+      "vertices": 129532,
+      "triangles": 259060,
+      "pial": "lh-pial.bin.gz",
+      "white": "lh-white.bin.gz",
+      "faces": "lh-faces.bin.gz",
+      "regions": "lh-regions.bin.gz",
+      "relief": "lh-relief.bin.gz"
+    },
+    {
+      "side": "rh",
+      "vertices": 129125,
+      "triangles": 258246,
+      "pial": "rh-pial.bin.gz",
+      "white": "rh-white.bin.gz",
+      "faces": "rh-faces.bin.gz",
+      "regions": "rh-regions.bin.gz",
+      "relief": "rh-relief.bin.gz"
+    }
+  ],
+  "deep": [
+    {
+      "key": "thalamus_l",
+      "name": "Left thalamus",
+      "color": "#9b7ff4",
+      "labels": [
+        10
+      ],
+      "vertices": 3874,
+      "triangles": 7740,
+      "position": "thalamus_l-positions.bin.gz",
+      "faces": "thalamus_l-faces.bin.gz",
+      "center": [
+        -13.400877952575684,
+        -26.47057342529297,
+        17.52942657470703
+      ]
+    },
+    {
+      "key": "thalamus_r",
+      "name": "Right thalamus",
+      "color": "#9b7ff4",
+      "labels": [
+        49
+      ],
+      "vertices": 3671,
+      "triangles": 7350,
+      "position": "thalamus_r-positions.bin.gz",
+      "faces": "thalamus_r-faces.bin.gz",
+      "center": [
+        11.15649700164795,
+        -26.63810920715332,
+        14.799918174743652
+      ]
+    },
+    {
+      "key": "caudate_l",
+      "name": "Left caudate",
+      "color": "#64d8ff",
+      "labels": [
+        11
+      ],
+      "vertices": 3542,
+      "triangles": 7096,
+      "position": "caudate_l-positions.bin.gz",
+      "faces": "caudate_l-faces.bin.gz",
+      "center": [
+        -13.345003128051758,
+        -5.649350643157959,
+        27.824392318725586
+      ]
+    },
+    {
+      "key": "caudate_r",
+      "name": "Right caudate",
+      "color": "#64d8ff",
+      "labels": [
+        50
+      ],
+      "vertices": 3692,
+      "triangles": 7420,
+      "position": "caudate_r-positions.bin.gz",
+      "faces": "caudate_r-faces.bin.gz",
+      "center": [
+        17.09317398071289,
+        -6.913055419921875,
+        25.34723663330078
+      ]
+    },
+    {
+      "key": "putamen_l",
+      "name": "Left putamen",
+      "color": "#4cc9a7",
+      "labels": [
+        12
+      ],
+      "vertices": 3637,
+      "triangles": 7282,
+      "position": "putamen_l-positions.bin.gz",
+      "faces": "putamen_l-faces.bin.gz",
+      "center": [
+        -25.437036514282227,
+        -8.315506935119629,
+        17.015810012817383
+      ]
+    },
+    {
+      "key": "putamen_r",
+      "name": "Right putamen",
+      "color": "#4cc9a7",
+      "labels": [
+        51
+      ],
+      "vertices": 3437,
+      "triangles": 6874,
+      "position": "putamen_r-positions.bin.gz",
+      "faces": "putamen_r-faces.bin.gz",
+      "center": [
+        25.586994171142578,
+        -8.297497749328613,
+        12.837212562561035
+      ]
+    },
+    {
+      "key": "pallidum_l",
+      "name": "Left globus pallidus",
+      "color": "#95c96a",
+      "labels": [
+        13
+      ],
+      "vertices": 1562,
+      "triangles": 3120,
+      "position": "pallidum_l-positions.bin.gz",
+      "faces": "pallidum_l-faces.bin.gz",
+      "center": [
+        -21.12611961364746,
+        -10.194622039794922,
+        13.096671104431152
+      ]
+    },
+    {
+      "key": "pallidum_r",
+      "name": "Right globus pallidus",
+      "color": "#95c96a",
+      "labels": [
+        52
+      ],
+      "vertices": 1282,
+      "triangles": 2560,
+      "position": "pallidum_r-positions.bin.gz",
+      "faces": "pallidum_r-faces.bin.gz",
+      "center": [
+        20.214508056640625,
+        -12.166146278381348,
+        11.023401260375977
+      ]
+    },
+    {
+      "key": "hippocampus_l",
+      "name": "Left hippocampus",
+      "color": "#d887ff",
+      "labels": [
+        17
+      ],
+      "vertices": 3222,
+      "triangles": 6452,
+      "position": "hippocampus_l-positions.bin.gz",
+      "faces": "hippocampus_l-faces.bin.gz",
+      "center": [
+        -23.97206687927246,
+        -27.069211959838867,
+        0.8348851799964905
+      ]
+    },
+    {
+      "key": "hippocampus_r",
+      "name": "Right hippocampus",
+      "color": "#d887ff",
+      "labels": [
+        53
+      ],
+      "vertices": 3305,
+      "triangles": 6618,
+      "position": "hippocampus_r-positions.bin.gz",
+      "faces": "hippocampus_r-faces.bin.gz",
+      "center": [
+        19.894855499267578,
+        -27.705142974853516,
+        -3.278820037841797
+      ]
+    },
+    {
+      "key": "amygdala_l",
+      "name": "Left amygdala",
+      "color": "#ff7b9d",
+      "labels": [
+        18
+      ],
+      "vertices": 1526,
+      "triangles": 3056,
+      "position": "amygdala_l-positions.bin.gz",
+      "faces": "amygdala_l-faces.bin.gz",
+      "center": [
+        -23.14285659790039,
+        -9.435779571533203,
+        -1.1100916862487793
+      ]
+    },
+    {
+      "key": "amygdala_r",
+      "name": "Right amygdala",
+      "color": "#ff7b9d",
+      "labels": [
+        54
+      ],
+      "vertices": 1575,
+      "triangles": 3158,
+      "position": "amygdala_r-positions.bin.gz",
+      "faces": "amygdala_r-faces.bin.gz",
+      "center": [
+        19.849206924438477,
+        -9.364127159118652,
+        -5.366031646728516
+      ]
+    },
+    {
+      "key": "accumbens_l",
+      "name": "Left nucleus accumbens",
+      "color": "#ffc857",
+      "labels": [
+        26
+      ],
+      "vertices": 625,
+      "triangles": 1262,
+      "position": "accumbens_l-positions.bin.gz",
+      "faces": "accumbens_l-faces.bin.gz",
+      "center": [
+        -6.792799949645996,
+        -0.004000000189989805,
+        11.1496000289917
+      ]
+    },
+    {
+      "key": "accumbens_r",
+      "name": "Right nucleus accumbens",
+      "color": "#ffc857",
+      "labels": [
+        58
+      ],
+      "vertices": 840,
+      "triangles": 1684,
+      "position": "accumbens_r-positions.bin.gz",
+      "faces": "accumbens_r-faces.bin.gz",
+      "center": [
+        9.147619247436523,
+        2.334523916244507,
+        10.747618675231934
+      ]
+    },
+    {
+      "key": "ventraldc_l",
+      "name": "Left ventral diencephalon",
+      "color": "#ff9f68",
+      "labels": [
+        28
+      ],
+      "vertices": 3159,
+      "triangles": 6346,
+      "position": "ventraldc_l-positions.bin.gz",
+      "faces": "ventraldc_l-faces.bin.gz",
+      "center": [
+        -12.837132453918457,
+        -22.344255447387695,
+        3.8858816623687744
+      ]
+    },
+    {
+      "key": "ventraldc_r",
+      "name": "Right ventral diencephalon",
+      "color": "#ff9f68",
+      "labels": [
+        60
+      ],
+      "vertices": 2995,
+      "triangles": 5994,
+      "position": "ventraldc_r-positions.bin.gz",
+      "faces": "ventraldc_r-faces.bin.gz",
+      "center": [
+        9.078965187072754,
+        -21.884641647338867,
+        1.4933222532272339
+      ]
+    },
+    {
+      "key": "cerebellum_ctx_l",
+      "name": "Left cerebellar cortex",
+      "color": "#6fa8ff",
+      "labels": [
+        8
+      ],
+      "vertices": 28790,
+      "triangles": 57792,
+      "position": "cerebellum_ctx_l-positions.bin.gz",
+      "faces": "cerebellum_ctx_l-faces.bin.gz",
+      "center": [
+        -28.65497589111328,
+        -61.42240524291992,
+        -23.114900588989258
+      ],
+      "isoLevel": 0.501
+    },
+    {
+      "key": "cerebellum_ctx_r",
+      "name": "Right cerebellar cortex",
+      "color": "#6fa8ff",
+      "labels": [
+        47
+      ],
+      "vertices": 28450,
+      "triangles": 57288,
+      "position": "cerebellum_ctx_r-positions.bin.gz",
+      "faces": "cerebellum_ctx_r-faces.bin.gz",
+      "center": [
+        13.561616897583008,
+        -63.062740325927734,
+        -26.6179256439209
+      ]
+    },
+    {
+      "key": "cerebellum_wm_l",
+      "name": "Left cerebellar white matter",
+      "color": "#c4d8ff",
+      "labels": [
+        7
+      ],
+      "vertices": 11349,
+      "triangles": 22782,
+      "position": "cerebellum_wm_l-positions.bin.gz",
+      "faces": "cerebellum_wm_l-faces.bin.gz",
+      "center": [
+        -23.601154327392578,
+        -58.35884094238281,
+        -20.344831466674805
+      ]
+    },
+    {
+      "key": "cerebellum_wm_r",
+      "name": "Right cerebellar white matter",
+      "color": "#c4d8ff",
+      "labels": [
+        46
+      ],
+      "vertices": 11235,
+      "triangles": 22522,
+      "position": "cerebellum_wm_r-positions.bin.gz",
+      "faces": "cerebellum_wm_r-faces.bin.gz",
+      "center": [
+        9.082376480102539,
+        -59.49430465698242,
+        -22.613662719726562
+      ]
+    },
+    {
+      "key": "brainstem",
+      "name": "Brainstem",
+      "color": "#98a7bd",
+      "labels": [
+        16
+      ],
+      "vertices": 8231,
+      "triangles": 16474,
+      "position": "brainstem-positions.bin.gz",
+      "faces": "brainstem-faces.bin.gz",
+      "center": [
+        -4.561839580535889,
+        -35.704227447509766,
+        -19.845157623291016
+      ]
+    },
+    {
+      "key": "latvent_l",
+      "name": "Left lateral ventricle",
+      "color": "#63d8ff",
+      "labels": [
+        4,
+        5
+      ],
+      "vertices": 12174,
+      "triangles": 24384,
+      "position": "latvent_l-positions.bin.gz",
+      "faces": "latvent_l-faces.bin.gz",
+      "center": [
+        -18.028913497924805,
+        -29.741168975830078,
+        22.658863067626953
+      ]
+    },
+    {
+      "key": "latvent_r",
+      "name": "Right lateral ventricle",
+      "color": "#63d8ff",
+      "labels": [
+        43,
+        44
+      ],
+      "vertices": 12020,
+      "triangles": 24088,
+      "position": "latvent_r-positions.bin.gz",
+      "faces": "latvent_r-faces.bin.gz",
+      "center": [
+        17.617969512939453,
+        -28.956905364990234,
+        18.14583969116211
+      ]
+    },
+    {
+      "key": "thirdvent",
+      "name": "Third ventricle",
+      "color": "#63d8ff",
+      "labels": [
+        14
+      ],
+      "vertices": 934,
+      "triangles": 1864,
+      "position": "thirdvent-positions.bin.gz",
+      "faces": "thirdvent-faces.bin.gz",
+      "center": [
+        -0.7173447608947754,
+        -19.26017189025879,
+        8.426124572753906
+      ]
+    },
+    {
+      "key": "fourthvent",
+      "name": "Fourth ventricle",
+      "color": "#63d8ff",
+      "labels": [
+        15
+      ],
+      "vertices": 1990,
+      "triangles": 3988,
+      "position": "fourthvent-positions.bin.gz",
+      "faces": "fourthvent-faces.bin.gz",
+      "center": [
+        -6.815075397491455,
+        -48.06985092163086,
+        -23.367839813232422
+      ]
+    },
+    {
+      "key": "corpus_callosum",
+      "name": "Corpus callosum",
+      "color": "#f1f3f8",
+      "labels": [
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "vertices": 3041,
+      "triangles": 6090,
+      "position": "corpus_callosum-positions.bin.gz",
+      "faces": "corpus_callosum-faces.bin.gz",
+      "center": [
+        0.8929628133773804,
+        -15.245807647705078,
+        31.19352149963379
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": 0,
+      "name": "Unknown",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "G_and_S_frontomargin",
+      "rgb": [
+        23,
+        220,
+        60
+      ]
+    },
+    {
+      "id": 2,
+      "name": "G_and_S_occipital_inf",
+      "rgb": [
+        23,
+        60,
+        180
+      ]
+    },
+    {
+      "id": 3,
+      "name": "G_and_S_paracentral",
+      "rgb": [
+        63,
+        100,
+        60
+      ]
+    },
+    {
+      "id": 4,
+      "name": "G_and_S_subcentral",
+      "rgb": [
+        63,
+        20,
+        220
+      ]
+    },
+    {
+      "id": 5,
+      "name": "G_and_S_transv_frontopol",
+      "rgb": [
+        13,
+        0,
+        250
+      ]
+    },
+    {
+      "id": 6,
+      "name": "G_and_S_cingul-Ant",
+      "rgb": [
+        26,
+        60,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "G_and_S_cingul-Mid-Ant",
+      "rgb": [
+        26,
+        60,
+        75
+      ]
+    },
+    {
+      "id": 8,
+      "name": "G_and_S_cingul-Mid-Post",
+      "rgb": [
+        26,
+        60,
+        150
+      ]
+    },
+    {
+      "id": 9,
+      "name": "G_cingul-Post-dorsal",
+      "rgb": [
+        25,
+        60,
+        250
+      ]
+    },
+    {
+      "id": 10,
+      "name": "G_cingul-Post-ventral",
+      "rgb": [
+        60,
+        25,
+        25
+      ]
+    },
+    {
+      "id": 11,
+      "name": "G_cuneus",
+      "rgb": [
+        180,
+        20,
+        20
+      ]
+    },
+    {
+      "id": 12,
+      "name": "G_front_inf-Opercular",
+      "rgb": [
+        220,
+        20,
+        100
+      ]
+    },
+    {
+      "id": 13,
+      "name": "G_front_inf-Orbital",
+      "rgb": [
+        140,
+        60,
+        60
+      ]
+    },
+    {
+      "id": 14,
+      "name": "G_front_inf-Triangul",
+      "rgb": [
+        180,
+        220,
+        140
+      ]
+    },
+    {
+      "id": 15,
+      "name": "G_front_middle",
+      "rgb": [
+        140,
+        100,
+        180
+      ]
+    },
+    {
+      "id": 16,
+      "name": "G_front_sup",
+      "rgb": [
+        180,
+        20,
+        140
+      ]
+    },
+    {
+      "id": 17,
+      "name": "G_Ins_lg_and_S_cent_ins",
+      "rgb": [
+        23,
+        10,
+        10
+      ]
+    },
+    {
+      "id": 18,
+      "name": "G_insular_short",
+      "rgb": [
+        225,
+        140,
+        140
+      ]
+    },
+    {
+      "id": 19,
+      "name": "G_occipital_middle",
+      "rgb": [
+        180,
+        60,
+        180
+      ]
+    },
+    {
+      "id": 20,
+      "name": "G_occipital_sup",
+      "rgb": [
+        20,
+        220,
+        60
+      ]
+    },
+    {
+      "id": 21,
+      "name": "G_oc-temp_lat-fusifor",
+      "rgb": [
+        60,
+        20,
+        140
+      ]
+    },
+    {
+      "id": 22,
+      "name": "G_oc-temp_med-Lingual",
+      "rgb": [
+        220,
+        180,
+        140
+      ]
+    },
+    {
+      "id": 23,
+      "name": "G_oc-temp_med-Parahip",
+      "rgb": [
+        65,
+        100,
+        20
+      ]
+    },
+    {
+      "id": 24,
+      "name": "G_orbital",
+      "rgb": [
+        220,
+        60,
+        20
+      ]
+    },
+    {
+      "id": 25,
+      "name": "G_pariet_inf-Angular",
+      "rgb": [
+        20,
+        60,
+        220
+      ]
+    },
+    {
+      "id": 26,
+      "name": "G_pariet_inf-Supramar",
+      "rgb": [
+        100,
+        100,
+        60
+      ]
+    },
+    {
+      "id": 27,
+      "name": "G_parietal_sup",
+      "rgb": [
+        220,
+        180,
+        220
+      ]
+    },
+    {
+      "id": 28,
+      "name": "G_postcentral",
+      "rgb": [
+        20,
+        180,
+        140
+      ]
+    },
+    {
+      "id": 29,
+      "name": "G_precentral",
+      "rgb": [
+        60,
+        140,
+        180
+      ]
+    },
+    {
+      "id": 30,
+      "name": "G_precuneus",
+      "rgb": [
+        25,
+        20,
+        140
+      ]
+    },
+    {
+      "id": 31,
+      "name": "G_rectus",
+      "rgb": [
+        20,
+        60,
+        100
+      ]
+    },
+    {
+      "id": 32,
+      "name": "G_subcallosal",
+      "rgb": [
+        60,
+        220,
+        20
+      ]
+    },
+    {
+      "id": 33,
+      "name": "G_temp_sup-G_T_transv",
+      "rgb": [
+        60,
+        60,
+        220
+      ]
+    },
+    {
+      "id": 34,
+      "name": "G_temp_sup-Lateral",
+      "rgb": [
+        220,
+        60,
+        220
+      ]
+    },
+    {
+      "id": 35,
+      "name": "G_temp_sup-Plan_polar",
+      "rgb": [
+        65,
+        220,
+        60
+      ]
+    },
+    {
+      "id": 36,
+      "name": "G_temp_sup-Plan_tempo",
+      "rgb": [
+        25,
+        140,
+        20
+      ]
+    },
+    {
+      "id": 37,
+      "name": "G_temporal_inf",
+      "rgb": [
+        220,
+        220,
+        100
+      ]
+    },
+    {
+      "id": 38,
+      "name": "G_temporal_middle",
+      "rgb": [
+        180,
+        60,
+        60
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Lat_Fis-ant-Horizont",
+      "rgb": [
+        61,
+        20,
+        220
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Lat_Fis-ant-Vertical",
+      "rgb": [
+        61,
+        20,
+        60
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Lat_Fis-post",
+      "rgb": [
+        61,
+        60,
+        100
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Medial_wall",
+      "rgb": [
+        25,
+        25,
+        25
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Pole_occipital",
+      "rgb": [
+        140,
+        20,
+        60
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Pole_temporal",
+      "rgb": [
+        220,
+        180,
+        20
+      ]
+    },
+    {
+      "id": 45,
+      "name": "S_calcarine",
+      "rgb": [
+        63,
+        180,
+        180
+      ]
+    },
+    {
+      "id": 46,
+      "name": "S_central",
+      "rgb": [
+        221,
+        20,
+        10
+      ]
+    },
+    {
+      "id": 47,
+      "name": "S_cingul-Marginalis",
+      "rgb": [
+        221,
+        20,
+        100
+      ]
+    },
+    {
+      "id": 48,
+      "name": "S_circular_insula_ant",
+      "rgb": [
+        221,
+        60,
+        140
+      ]
+    },
+    {
+      "id": 49,
+      "name": "S_circular_insula_inf",
+      "rgb": [
+        221,
+        20,
+        220
+      ]
+    },
+    {
+      "id": 50,
+      "name": "S_circular_insula_sup",
+      "rgb": [
+        61,
+        220,
+        220
+      ]
+    },
+    {
+      "id": 51,
+      "name": "S_collat_transv_ant",
+      "rgb": [
+        100,
+        200,
+        200
+      ]
+    },
+    {
+      "id": 52,
+      "name": "S_collat_transv_post",
+      "rgb": [
+        10,
+        200,
+        200
+      ]
+    },
+    {
+      "id": 53,
+      "name": "S_front_inf",
+      "rgb": [
+        221,
+        220,
+        20
+      ]
+    },
+    {
+      "id": 54,
+      "name": "S_front_middle",
+      "rgb": [
+        141,
+        20,
+        100
+      ]
+    },
+    {
+      "id": 55,
+      "name": "S_front_sup",
+      "rgb": [
+        61,
+        220,
+        100
+      ]
+    },
+    {
+      "id": 56,
+      "name": "S_interm_prim-Jensen",
+      "rgb": [
+        141,
+        60,
+        20
+      ]
+    },
+    {
+      "id": 57,
+      "name": "S_intrapariet_and_P_trans",
+      "rgb": [
+        143,
+        20,
+        220
+      ]
+    },
+    {
+      "id": 58,
+      "name": "S_oc_middle_and_Lunatus",
+      "rgb": [
+        101,
+        60,
+        220
+      ]
+    },
+    {
+      "id": 59,
+      "name": "S_oc_sup_and_transversal",
+      "rgb": [
+        21,
+        20,
+        140
+      ]
+    },
+    {
+      "id": 60,
+      "name": "S_occipital_ant",
+      "rgb": [
+        61,
+        20,
+        180
+      ]
+    },
+    {
+      "id": 61,
+      "name": "S_oc-temp_lat",
+      "rgb": [
+        221,
+        140,
+        20
+      ]
+    },
+    {
+      "id": 62,
+      "name": "S_oc-temp_med_and_Lingual",
+      "rgb": [
+        141,
+        100,
+        220
+      ]
+    },
+    {
+      "id": 63,
+      "name": "S_orbital_lateral",
+      "rgb": [
+        221,
+        100,
+        20
+      ]
+    },
+    {
+      "id": 64,
+      "name": "S_orbital_med-olfact",
+      "rgb": [
+        181,
+        200,
+        20
+      ]
+    },
+    {
+      "id": 65,
+      "name": "S_orbital-H_Shaped",
+      "rgb": [
+        101,
+        20,
+        20
+      ]
+    },
+    {
+      "id": 66,
+      "name": "S_parieto_occipital",
+      "rgb": [
+        101,
+        100,
+        180
+      ]
+    },
+    {
+      "id": 67,
+      "name": "S_pericallosal",
+      "rgb": [
+        181,
+        220,
+        20
+      ]
+    },
+    {
+      "id": 68,
+      "name": "S_postcentral",
+      "rgb": [
+        21,
+        140,
+        200
+      ]
+    },
+    {
+      "id": 69,
+      "name": "S_precentral-inf-part",
+      "rgb": [
+        21,
+        20,
+        240
+      ]
+    },
+    {
+      "id": 70,
+      "name": "S_precentral-sup-part",
+      "rgb": [
+        21,
+        20,
+        200
+      ]
+    },
+    {
+      "id": 71,
+      "name": "S_suborbital",
+      "rgb": [
+        21,
+        20,
+        60
+      ]
+    },
+    {
+      "id": 72,
+      "name": "S_subparietal",
+      "rgb": [
+        101,
+        60,
+        60
+      ]
+    },
+    {
+      "id": 73,
+      "name": "S_temporal_inf",
+      "rgb": [
+        21,
+        180,
+        180
+      ]
+    },
+    {
+      "id": 74,
+      "name": "S_temporal_sup",
+      "rgb": [
+        223,
+        220,
+        60
+      ]
+    },
+    {
+      "id": 75,
+      "name": "S_temporal_transverse",
+      "rgb": [
+        221,
+        60,
+        60
+      ]
+    }
+  ]
+}

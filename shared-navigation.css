@@ -1,0 +1,15 @@
+.yna-main-nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-nav button{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:38px!important;padding:8px 12px!important;border:1px solid transparent!important;border-radius:9px!important;background:transparent!important;color:var(--yna-muted)!important;font:500 14px/1.2 'Hanken Grotesk',sans-serif!important;white-space:nowrap!important;box-shadow:none!important;opacity:1!important}
+html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-nav button:hover{background:var(--f-panel3)!important;color:var(--f-text)!important}
+html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-nav button[aria-current="page"]{background:var(--yna-accent)!important;color:#10131c!important;font-weight:650!important}
+.yna-main-nav button:focus-visible{outline:2px solid var(--yna-accent)!important;outline-offset:2px}
+#yna-practice{width:min(440px,calc(100vw - 32px));padding:26px;border:1px solid var(--yna-line);border-radius:16px;background:var(--f-bg1);color:var(--f-text)}
+#yna-practice::backdrop{background:rgba(0,0,0,.65)}
+#yna-practice h2{font:500 30px Georgia,serif;margin:0 0 10px}
+#yna-practice p{font-size:15px;color:var(--yna-muted);margin:0 0 18px}
+#yna-practice>button{display:block;width:100%;padding:16px;margin:10px 0;text-align:left;border:1px solid var(--yna-line);border-radius:10px;background:var(--f-panel2);color:var(--f-text)}
+#yna-practice>button:hover{border-color:var(--yna-accent)}
+#yna-practice strong,#yna-practice span{display:block}#yna-practice span{font-size:14px;color:var(--yna-muted);margin-top:5px}
+#yna-practice .yna-close{float:right;font-size:24px;padding:0 6px;background:transparent;color:var(--f-text);border:0}
+@media(max-width:1150px){#brain-atlas-app-shell .ba-v163-header{display:flex!important;flex-wrap:wrap!important;height:auto!important;gap:10px!important;padding:12px!important}#brain-atlas-app-shell .ba-v163-head-actions{flex-wrap:wrap!important;min-width:0!important}#brain-atlas-app-shell .ba-v163-context{flex:1 1 220px!important}#landing-page .nh-nav,#landing-page .nh-nav-actions{flex-wrap:wrap!important;gap:10px!important}}
+@media(max-width:600px){.yna-main-nav{gap:2px}html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-nav button{padding:8px!important;font-size:13px!important}#atlas-app-shell .atlas-top-nav{justify-content:flex-start!important}}

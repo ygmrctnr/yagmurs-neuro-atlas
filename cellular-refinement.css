@@ -1,0 +1,32 @@
+/* Cellular refinement: preserve scientific content and interactive IDs. */
+#atlas-app-shell .cellular-heading{align-items:center!important;padding:12px 0 4px!important;gap:12px!important}
+#atlas-app-shell .cellular-heading h1{font-size:26px!important;line-height:1.2!important;margin:0!important}
+#atlas-app-shell .cellular-heading h1:before{content:none}
+#atlas-app-shell .cellular-heading>div:first-child>div{display:none!important}
+#atlas-app-shell .cellular-intro{font-size:14px;line-height:1.5;color:var(--yna-muted);max-width:440px}
+#atlas-app-shell .atlas-top-nav{gap:14px!important;font-size:14px!important}
+#atlas-app-shell .atlas-header-row{gap:16px;flex-wrap:wrap}
+#atlas-app-shell #left-tab-anatomy [id^="stage-btn-"]>div>div:first-child,#atlas-app-shell #left-tab-anatomy [id^="stage-btn-"]>span{display:none!important}
+#atlas-app-shell #left-tab-anatomy .atlas-card{padding:12px!important;min-height:68px}
+#atlas-app-shell #left-tab-anatomy .atlas-card .text-xs{font-size:15px!important;margin-top:0!important}
+#atlas-app-shell #left-tab-anatomy .atlas-card.active{border-left:3px solid var(--yna-accent)!important}
+#atlas-app-shell .cellular-model-note{font-size:13px;line-height:1.5;color:var(--yna-muted);background:transparent!important}
+#atlas-app-shell .cellular-model-note summary{cursor:pointer;padding:4px 0;color:var(--yna-text);font-size:14px}
+#atlas-app-shell .cellular-model-note>div{margin-top:10px;font-size:13px!important}
+#atlas-app-shell [id^="path-card-"]{width:100%;text-align:left;font:inherit;color:inherit}
+#atlas-app-shell #left-tab-clinical .text-xs{font-size:14px!important}
+#atlas-app-shell #clinical-left-desc,#atlas-app-shell #spotlight-body,#atlas-app-shell #spotlight-body p{font-size:16px!important;line-height:1.65!important}
+#atlas-app-shell #spotlight-key-function{font-size:15px!important;line-height:1.5!important}
+#atlas-app-shell #spotlight-title{font-size:28px!important;line-height:1.2!important}
+#atlas-app-shell #spotlight-header-label{font-size:12px!important;letter-spacing:.06em!important}
+#atlas-app-shell #spotlight-pdb-badge{display:none!important}
+#atlas-app-shell #spotlight-category{font-size:13px!important}
+#atlas-app-shell #spotlight-dot{display:none!important}
+#atlas-app-shell .viewport-telemetry-row{letter-spacing:normal!important}
+#atlas-app-shell #structure-search{font-size:14px!important}
+#atlas-app-shell .overflow-y-auto{scrollbar-width:thin;scrollbar-color:var(--yna-accent) transparent;scrollbar-gutter:stable}
+#atlas-app-shell :is(button,summary,input):focus-visible{outline:2px solid var(--yna-accent)!important;outline-offset:3px!important}
+#atlas-app-shell :is(.signal-journey-section,.synapse-v13-section){padding:32px var(--atlas-gutter)!important;background:var(--yna-bg)!important}
+#atlas-app-shell :is(.signal-journey-section,.synapse-v13-section) h2{font-size:28px!important}
+@media(max-width:800px){#atlas-app-shell .cellular-heading{align-items:flex-start!important}#atlas-app-shell .atlas-top-nav{gap:10px!important;flex-wrap:wrap}#atlas-app-shell .cellular-intro{max-width:none}#atlas-app-shell .atlas-workspace{gap:12px!important}}
+#cellular-render-fallback{position:absolute;top:35%;left:12%;right:12%;z-index:15;padding:22px;border:1px solid var(--yna-line);border-radius:12px;background:var(--yna-panel);color:var(--yna-text);font-size:16px;line-height:1.6;text-align:center}

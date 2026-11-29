@@ -1,0 +1,43 @@
+/* MRI workspace: image first, controls in a separately scrolling column. */
+#brain-atlas-app-shell #fold-v9-mri-layer{padding:24px;gap:20px;overflow:hidden;background:var(--f-bg,#0c1320);grid-template-columns:minmax(0,1fr) 310px;grid-template-rows:auto minmax(0,1fr);color:var(--f-text,#e7edf6)}
+#fold-v9-mri-layer .fold-v9-mri-head{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:20px;padding:0;background:none;border:0}
+#fold-v9-mri-layer .fold-v9-mri-head>div:first-child{margin-right:auto}
+#fold-v9-mri-layer h2{font-size:32px;margin:6px 0}
+#fold-v9-mri-layer .fold-v9-mri-head p{font-size:16px;margin:0;line-height:1.5}
+#fold-v9-mri-layer .fold-v9-mri-main{grid-column:1;grid-row:2;min-height:320px;min-width:0;margin:0;border:1px solid var(--f-border,#344257);border-radius:16px;overflow:hidden;background:#080c13}
+#fold-v9-mri-layer .yna-mri-sidebar{grid-column:2;grid-row:2;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-gutter:stable;display:flex;flex-direction:column;gap:20px;padding-right:4px}
+#fold-v9-mri-layer .fold-v9-mri-foot{display:block;padding:20px;margin:0;border:1px solid var(--f-border,#344257);border-radius:14px;background:var(--f-panel,#142033)}
+#fold-v9-mri-selected{font-size:20px;line-height:1.4;display:block}
+#fold-v9-mri-layer .fold-v9-mri-foot small{font-size:13px;line-height:1.5;display:block;margin-top:12px}
+#fold-v9-mri-layer .fold-v9-mri-tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:center}
+#fold-v9-mri-layer .fold-v9-mri-tools label{display:grid;gap:8px;flex:1}
+#fold-v9-mri-layer .yna-mri-target-status{font-size:14px;line-height:1.6;margin:10px 0}
+#fold-v9-mri-layer button,#fold-v9-mri-layer select{font:inherit;font-size:14px;min-height:42px;border-radius:8px;cursor:pointer}
+#fold-v9-mri-layer button:disabled{opacity:.45;cursor:not-allowed}
+#fold-v9-mri-layer select{background:var(--f-panel,#142033);color:inherit;border:1px solid var(--f-border,#65748a);padding:8px;max-width:100%;width:100%}
+#fold-v9-mri-layer .fold-v9-mri-plane{display:flex;flex-wrap:wrap;gap:4px;padding:4px}
+#fold-v9-mri-layer .yna-mri-toolbar{display:flex;gap:8px}
+#fold-v9-mri-layer .yna-mri-toolbar button{padding:10px 16px;background:var(--f-panel,#142033);color:inherit;border:1px solid var(--f-border,#445268)}
+#fold-v9-mri-layer .yna-mri-controls{margin:0;min-width:0;padding:20px;border:1px solid var(--f-border,#344257);border-radius:14px;background:var(--f-panel,#142033);font-size:14px}
+#fold-v9-mri-layer .yna-mri-controls legend{padding:0 6px;font-size:16px;font-weight:600}
+#fold-v9-mri-layer .yna-mri-sliders,#fold-v9-mri-layer .yna-mri-settings{display:grid;gap:22px;grid-template-columns:1fr}
+#fold-v9-mri-layer .yna-mri-controls label{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+#fold-v9-mri-layer .yna-mri-controls input{width:100%;min-width:0;accent-color:var(--f-accent,#8edbe4);cursor:pointer}
+#fold-v9-mri-layer .yna-mri-controls output{font-variant-numeric:tabular-nums}
+#fold-v9-mri-layer .yna-mri-controls p{line-height:1.6;margin:12px 0 0;font-size:13px}
+#fold-v9-mri-layer details{border-top:1px solid var(--f-border,#344257);margin-top:22px;padding-top:16px}
+#fold-v9-mri-layer summary{cursor:pointer;font-size:14px;font-weight:600;min-height:32px}
+#fold-v9-mri-layer .yna-mri-settings{margin-top:14px}
+#fold-v9-mri-layer :focus-visible{outline:2px solid var(--f-accent,#8edbe4);outline-offset:3px}
+#fold-v9-mri-layer .fold-v9-mri-alert{padding:24px;max-width:480px;font-size:16px;line-height:1.6}
+#fold-v9-mri-layer [hidden]{display:none!important}
+.yna-open-selection-mri{margin:8px 18px;padding:10px 14px;border:1px solid var(--f-border,#65748a);border-radius:8px;background:var(--f-panel,#142033);color:var(--f-text,#e7edf6);font:inherit;cursor:pointer}
+@media(max-width:950px){#brain-atlas-app-shell #fold-v9-mri-layer{padding:16px;overflow:auto;grid-template-columns:1fr;grid-template-rows:auto minmax(360px,55vh) auto}#fold-v9-mri-layer .yna-mri-sidebar{grid-column:1;grid-row:3;overflow:visible;display:grid;grid-template-columns:1fr 1fr}#fold-v9-mri-layer .fold-v9-mri-main{grid-row:2}}
+@media(max-width:600px){#fold-v9-mri-layer .yna-mri-sidebar{display:flex}#fold-v9-mri-layer .fold-v9-mri-head{gap:12px}#fold-v9-mri-layer .fold-v9-mri-plane{width:100%}#fold-v9-mri-layer .fold-v9-mri-plane button{flex:1;padding:8px}#fold-v9-mri-layer h2{font-size:28px}}
+#brain-atlas-app-shell.fold-v9-show-mri #fold-v9-mri-layer{display:grid!important}
+#fold-v9-mri-layer .fold-v9-mri-alert{inset:0;max-width:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--f-panel,#142033)}
+#fold-v9-mri-layer .fold-v9-mri-alert p{max-width:460px}
+#fold-v9-mri-layer #fold-v9-mri-retry{padding:10px 20px;border:1px solid var(--f-border,#65748a);background:var(--f-panel,#142033);color:inherit}
+#fold-v9-mri-layer .yna-mri-sliders label{display:grid;grid-template-columns:1fr auto;gap:10px}
+#fold-v9-mri-layer .yna-mri-sliders input{grid-column:1/-1;grid-row:2}
+#fold-v9-mri-layer .yna-mri-sliders output{grid-column:2;grid-row:1}

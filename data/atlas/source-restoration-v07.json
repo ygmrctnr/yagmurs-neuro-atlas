@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-22",
+  "method": "Restoration of 16 existing Allen 2009b source-geometry poses, not 2009b→2009c registration",
+  "sourceAnnotation": "annotation_full.nii",
+  "annotation_sha256": "fe70dc0b4e6853627c2ff8eb162e7077b1c987be8486dbf96ed3cde46880815b",
+  "meshManifest": "data/atlas/fold-v15299-reference-meshes.json.gz",
+  "meshFileSha256": "f21992f8105be24feb0ff35bde5bcb91530544c7e2686a678575ef3286ed6ba3",
+  "changedCount": 16,
+  "changedItems": [
+    {
+      "key": "allen_olfactory_bulb_tract_l",
+      "method": "Reverse olfactory display-only rigid placement",
+      "maxVertexDisplacementInSiteSceneMm": 6.787,
+      "p95SourceIsovertexResidualMm": 0.1305
+    },
+    {
+      "key": "allen_olfactory_bulb_tract_r",
+      "method": "Reverse olfactory display-only rigid placement",
+      "maxVertexDisplacementInSiteSceneMm": 6.99,
+      "p95SourceIsovertexResidualMm": 0.1306
+    },
+    {
+      "key": "allen_midbrain_tegmentum",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 7.1
+    },
+    {
+      "key": "allen_cerebral_peduncle_l",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 6.654
+    },
+    {
+      "key": "allen_cerebral_peduncle_r",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 7.876
+    },
+    {
+      "key": "allen_basilar_pons",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 17.217
+    },
+    {
+      "key": "allen_pontine_tegmentum",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 16.826
+    },
+    {
+      "key": "allen_middle_cerebellar_peduncle_l",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 16.776
+    },
+    {
+      "key": "allen_middle_cerebellar_peduncle_r",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 17.654
+    },
+    {
+      "key": "allen_inferior_cerebellar_peduncle_l",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 18.495
+    },
+    {
+      "key": "allen_inferior_cerebellar_peduncle_r",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 18.938
+    },
+    {
+      "key": "allen_medullary_pyramid_l",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 26.193
+    },
+    {
+      "key": "allen_medullary_pyramid_r",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 26.269
+    },
+    {
+      "key": "allen_inferior_olive_l",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 22.481
+    },
+    {
+      "key": "allen_inferior_olive_r",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 22.745
+    },
+    {
+      "key": "allen_cerebral_aqueduct",
+      "method": "Restore pre-special-brainstem-fit source mesh",
+      "maxVertexDisplacementInSiteSceneMm": 8.263
+    }
+  ],
+  "sourceV98IntegrityStatus": "14 changed brainstem items restored exactly from v1.152.98; 2 olfactory meshes restored by source NIfTI indexed vertex rigid fit; remaining 42 unchanged",
+  "mriAlignment": "UNVERIFIED between MNI2009b symmetric and MNI2009c symmetric; cannot claim independent MRI anatomical correctness"
+}

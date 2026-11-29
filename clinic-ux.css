@@ -1,0 +1,36 @@
+/* Only navigation chrome outside Clinic; no atlas layout or rendering overrides. */
+html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-nav button[data-yna-nav="practice"],
+html body #brain-atlas-app-shell .ba-v107-quiz-btn,
+html body #brain-atlas-app-shell .ba-v107-quiz,
+html body #modal-tab-quiz,
+html body #brain-atlas-app-shell .yna-open-selection-mri{display:none!important}
+/* A single, contextual view selector lives in the page header. */
+#brain-atlas-app-shell.yna-clinic-open #fold-v9-view-picker{flex-shrink:0}
+#brain-atlas-app-shell.yna-clinic-open #fold-v9-view-picker button{white-space:nowrap!important}
+#brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{grid-template-columns:minmax(0,1fr) clamp(350px,29vw,440px)!important}
+#brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{height:calc(100% - 24px)!important}
+#yna-clinic-panel .ync-scroll{padding:24px!important;scrollbar-gutter:stable;scrollbar-width:thin;overscroll-behavior:contain}
+#yna-clinic-panel .ync-header{position:static!important;margin:0 0 20px;padding:0 0 20px;border-bottom:1px solid #3b304c}
+#yna-clinic-panel .ync-header h2{font-size:30px!important;line-height:1.15!important}
+#yna-clinic-panel .ync-lead,#yna-clinic-panel .ync-copy{font-size:16px!important;line-height:1.6!important}
+#yna-clinic-panel .ync-stagehead{margin:22px 0 0;padding-top:18px;border-top:1px solid #3b304c}
+#yna-clinic-panel .ync-stagehead h3,#yna-clinic-panel .ync-section h3{font-size:15px!important;color:#bcb2dd;margin-bottom:8px}
+#yna-clinic-panel .ync-section{margin-top:22px}
+#yna-clinic-panel .ync-stage-btn{min-height:56px}
+#yna-clinic-panel .ync-stage-value{font-size:15px}
+#yna-clinic-panel .ync-stage-kicker{font-size:12px}
+#yna-clinic-panel .ync-action{font-size:14px;min-height:42px}
+#yna-clinic-panel .ync-switches .ync-switch{font-size:14px;min-height:40px}
+#yna-clinic-panel .ync-region{font-size:14px;min-height:36px;padding:7px 10px}
+#yna-clinic-panel .ync-legend{font-size:12px;line-height:1.7}
+#yna-clinic-panel details{padding-top:16px;margin-top:20px;border-top:1px solid #3b304c}
+#yna-clinic-panel details summary{font-size:14px;min-height:28px}
+#yna-clinic-panel .ync-disclaimer p{font-size:14px;line-height:1.65}
+#yna-clinic-panel button:focus-visible,#yna-clinic-panel summary:focus-visible{outline:2px solid #a9a8fa;outline-offset:3px}
+@media(max-width:900px){#brain-atlas-app-shell.yna-clinic-open .ba-v163-layout{grid-template-columns:1fr!important}#brain-atlas-app-shell.yna-clinic-open #yna-clinic-panel{height:auto!important;max-height:none!important}#yna-clinic-panel .ync-scroll{padding:20px!important}}
+
+#yna-clinic-panel .ync-no-3d-note{display:none;padding:16px;border:1px solid #9688cb;border-radius:12px;font-size:15px;line-height:1.6}
+#brain-atlas-app-shell.ync-no-3d .ync-no-3d-note{display:block}
+#brain-atlas-app-shell.ync-no-3d :is(.ync-controls,.ync-secondary,.ync-regions,.ync-legend,.ync-overlay-chip,.ba-v163-dock){display:none!important}
+
+#brain-atlas-app-shell.ync-no-3d .ync-structures-section{display:none!important}

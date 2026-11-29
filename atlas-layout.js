@@ -1,0 +1,4 @@
+(()=>{'use strict';const left=document.querySelector('.ba-v163-left');if(!left)return;
+function group(id,title,selectors){let box=document.getElementById(id);if(!box){box=document.createElement('details');box.id=id;box.className='fold90-disclosure';const summary=document.createElement('summary');summary.textContent=title;box.append(summary);left.append(box)}for(const selector of selectors){const el=left.querySelector(selector);if(el&&el.parentElement!==box)box.append(el)}}
+function setup(){group('fold90-deep','Deep anatomy',['.ba-v121-deep-tools']);group('fold90-scene','Scene & opacity',['.ba-v163-opacity','.ba-v165-view-options']);group('fold90-spatial','Spatial controls & cutaway',['.ba-v125-explore-tools']);for(const id of ['fold90-deep','fold90-scene','fold90-spatial']){const el=document.getElementById(id),quiz=left.querySelector('.ba-v107-quiz-btn');if(quiz)left.insertBefore(el,quiz)}}setup();setTimeout(setup,1500);
+})();

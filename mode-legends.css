@@ -1,0 +1,16 @@
+#brain-atlas-app-shell #fold-mode-legends{margin:10px 0 14px;border:0;background:none}
+#brain-atlas-app-shell #fold-mode-legends[hidden]{display:none!important}
+#brain-atlas-app-shell #fold-mode-legends>#ba-lobe-legend,
+#brain-atlas-app-shell #fold-mode-legends>#fold-81-sulci-key,
+#brain-atlas-app-shell #fold-mode-legends>#fold-gyri-key{display:none!important;margin:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+#brain-atlas-app-shell #fold-mode-legends[data-mode="lobes"]>#ba-lobe-legend{display:grid!important}
+#brain-atlas-app-shell #fold-mode-legends[data-mode="sulci"]>#fold-81-sulci-key,
+#brain-atlas-app-shell #fold-mode-legends[data-mode="gyri"]>#fold-gyri-key{display:block!important}
+#brain-atlas-app-shell #fold-mode-legends .fold81-key-grid,.fold-gyri-list{max-height:250px;overflow-y:auto;scrollbar-width:thin}
+#brain-atlas-app-shell #fold-mode-legends button{font-size:12px!important;text-align:left;white-space:normal}
+#brain-atlas-app-shell #fold-gyri-key p{font-size:12px;color:#cbd5e1;line-height:1.5}
+#brain-atlas-app-shell .fold-gyri-list{display:grid;gap:4px}
+#brain-atlas-app-shell .fold-gyri-list button{display:flex;align-items:center;gap:8px;color:#e2e9f5;background:#17273a;padding:8px}
+#brain-atlas-app-shell .fold-gyri-list i{width:10px;height:10px;flex:0 0 10px;border-radius:50%}
+
+#brain-atlas-app-shell #fold85-leader[hidden],#brain-atlas-app-shell #fold85-anchor[hidden]{display:none!important}
