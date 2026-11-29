@@ -13,3 +13,42 @@ html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-n
 #yna-practice .yna-close{float:right;font-size:24px;padding:0 6px;background:transparent;color:var(--f-text);border:0}
 @media(max-width:1150px){#brain-atlas-app-shell .ba-v163-header{display:flex!important;flex-wrap:wrap!important;height:auto!important;gap:10px!important;padding:12px!important}#brain-atlas-app-shell .ba-v163-head-actions{flex-wrap:wrap!important;min-width:0!important}#brain-atlas-app-shell .ba-v163-context{flex:1 1 220px!important}#landing-page .nh-nav,#landing-page .nh-nav-actions{flex-wrap:wrap!important;gap:10px!important}}
 @media(max-width:600px){.yna-main-nav{gap:2px}html body :is(#landing-page,#atlas-app-shell,#brain-atlas-app-shell) .yna-main-nav button{padding:8px!important;font-size:13px!important}#atlas-app-shell .atlas-top-nav{justify-content:flex-start!important}}
+
+/* Phone-only 3D atlas layout and touch controls. */
+@media(max-width:899px){
+  html body #brain-atlas-app-shell .ba-v163-head-actions{
+    max-width:calc(100vw - 112px)!important;
+    overflow-x:auto!important;
+    overscroll-behavior-x:contain;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+  }
+  html body #brain-atlas-app-shell .ba-v163-head-actions::-webkit-scrollbar{display:none}
+  html body #brain-atlas-app-shell .ba-v163-head-actions .yna-main-nav{
+    display:flex!important;flex:0 0 auto!important;flex-wrap:nowrap!important;white-space:nowrap!important
+  }
+  html body #brain-atlas-app-shell .ba-v163-head-actions button{
+    min-height:42px!important;padding:8px 10px!important;font-size:11px!important;flex:0 0 auto!important
+  }
+  html body #brain-atlas-app-shell .ba-v163-left,
+  html body #brain-atlas-app-shell .ba-v163-right{
+    min-height:0!important;height:auto!important;max-height:min(58dvh,560px)!important;
+    overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;touch-action:pan-y;
+    padding-bottom:calc(12px + env(safe-area-inset-bottom))!important
+  }
+  html body #brain-atlas-app-shell .ba-v107-mobile-tabs{bottom:calc(72px + env(safe-area-inset-bottom))!important;gap:8px!important;padding:6px!important}
+  html body #brain-atlas-app-shell .ba-v107-mobile-tabs button{min-width:96px!important;min-height:42px!important;padding:10px 14px!important;font-size:12px!important}
+  html body #brain-atlas-app-shell .ba-v163-dock{
+    bottom:calc(8px + env(safe-area-inset-bottom))!important;min-height:48px!important;padding:5px!important;gap:4px!important;
+    overflow-x:auto!important;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none
+  }
+  html body #brain-atlas-app-shell .ba-v163-dock button{min-height:42px!important;padding:9px 11px!important;font-size:11px!important;flex:0 0 auto!important}
+}
+@media(max-width:480px){
+  html body #brain-atlas-app-shell .ba-v163-header{grid-template-columns:92px minmax(0,1fr)!important;padding-left:10px!important;padding-right:8px!important}
+  html body #brain-atlas-app-shell .ba-brand strong{font-size:18px!important}
+  html body #brain-atlas-app-shell .ba-v163-left,
+  html body #brain-atlas-app-shell .ba-v163-right{max-height:54dvh!important;min-height:0!important;overflow-y:auto!important}
+  html body #brain-atlas-app-shell .ba-v107-mobile-tabs button{min-width:104px!important}
+}
